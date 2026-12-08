@@ -1,0 +1,77 @@
+/* ==========================================================================
+   print.css — PDF e impresión
+   Cada diapositiva ocupa una página de 1280 × 720 px (16:9).
+   main.js agrega "deck is-pdf" antes de imprimir; con ?pdf=1 se ve igual en pantalla.
+   ========================================================================== */
+@page { size: 1280px 720px; margin: 0; }
+
+html.is-pdf { font-size: 16px; overflow: visible; height: auto; }
+html.is-pdf body { overflow: visible; height: auto; min-height: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html.is-pdf .deck-root { position: static; }
+html.is-pdf .slide {
+  position: relative; inset: auto;
+  width: 1280px; height: 720px; min-height: 0;
+  visibility: visible; opacity: 1; transform: none; transition: none;
+  break-after: page; page-break-after: always; break-inside: avoid;
+}
+html.is-pdf .slide:last-child { break-after: auto; page-break-after: auto; }
+html.is-pdf .topbar, html.is-pdf .progress, html.is-pdf .pager, html.is-pdf .kbd-hint,
+html.is-pdf .toc, html.is-pdf .skip-link { display: none !important; }
+html.is-pdf .r, html.is-pdf .r-pop, html.is-pdf .r-fade { opacity: 1 !important; }
+html.is-pdf *, html.is-pdf *::before, html.is-pdf *::after { animation: none !important; transition: none !important; }
+html.is-pdf .cfg-toast { display: none; }
+html.is-pdf .video-still { width: 100%; height: 100%; object-fit: cover; }
+html.is-pdf .s-workshop .bg .video-still { filter: saturate(.5); }
+html.is-pdf .paper .scan { display: none; }
+
+/* Cabecera impresa (reemplaza a la barra superior) */
+.pdf-head { display: none; }
+html.is-pdf .pdf-head {
+  position: absolute; z-index: 6; top: 1.15rem; left: 50%; transform: translateX(-50%);
+  width: calc(80rem - 2 * var(--pad-x));
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  color: var(--chalk);
+}
+.pdf-brand { display: flex; align-items: center; gap: .65rem; }
+.pdf-brand img { width: 1.9rem; height: 1.9rem; border-radius: .5rem; box-shadow: 0 0 0 1px rgba(255,255,255,.15); }
+.pdf-brand b { font-weight: 800; font-stretch: 115%; font-style: italic; font-size: .78rem; letter-spacing: .02em; text-transform: uppercase; }
+.pdf-brand > span { font-family: var(--f-mono); font-size: .56rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.pdf-ch { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--f-mono); font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); padding: .4rem .85rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(17,18,21,.66); }
+.pdf-ch b { color: var(--fucsia-hi); }
+html.is-pdf .on-light .pdf-head { color: var(--ink); }
+html.is-pdf .on-light .pdf-brand > span { color: #5d5f64; }
+html.is-pdf .on-light .pdf-ch { background: rgba(255,255,255,.75); color: #44464b; border-color: rgba(0,0,0,.1); }
+html.is-pdf .on-light .pdf-ch b { color: var(--fucsia); }
+html.is-pdf .s-cover .pdf-head { display: none; }
+html.is-pdf .s-cover .cover-tag { bottom: 1.2rem; }
+
+@media print {
+  html, body { background: var(--ink); }
+  .topbar, .progress, .pager, .kbd-hint, .toc, .skip-link { display: none !important; }
+}
+
+/* Peso del PDF: los filtros obligan a rasterizar; en PDF se usan sombras equivalentes */
+html.is-pdf .device { filter: none; }
+html.is-pdf .device.browser, html.is-pdf .device.tablet { box-shadow: 0 1.4rem 2.4rem rgba(0,0,0,.42); }
+html.is-pdf .on-light .device.browser { box-shadow: 0 1.2rem 2rem rgba(20,20,30,.16); }
+html.is-pdf .device.phone { box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), 0 0 0 1px rgba(0,0,0,.6), 0 1.4rem 2.4rem rgba(0,0,0,.42); }
+html.is-pdf *, html.is-pdf *::before, html.is-pdf *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html.is-pdf .cover-glow { filter: none; }
+html.is-pdf .cfg-stage svg.bike { filter: none; }
+html.is-pdf .bike .frame-tubes path, html.is-pdf .bike .tire { stroke-opacity: 1; }
+html.is-pdf .bike .tire { stroke: #1d1e22; }
+html.is-pdf .slide .bg img, html.is-pdf .slide .bg video, html.is-pdf .video-still,
+html.is-pdf .ch-photo img { filter: none !important; }
+html.is-pdf .s-auto .bg .video-still, html.is-pdf .s-workshop .bg .video-still { filter: none !important; }
+html.is-pdf .cover-topo { display: none; }
+html.is-pdf .s-cover .cover-bike { -webkit-mask-image: none; mask-image: none; }
+html.is-pdf .s-cover .bg::after {
+  z-index: 1;
+  background:
+    linear-gradient(90deg, var(--ink) 0%, var(--ink) 36.5%, rgba(11,11,13,.6) 42%, rgba(11,11,13,0) 54%),
+    linear-gradient(0deg, var(--ink) 0%, var(--ink) 3.2%, rgba(11,11,13,0) 17%),
+    linear-gradient(180deg, var(--ink) 0%, var(--ink) 9.6%, rgba(11,11,13,0) 24%);
+}
+html.is-pdf .cover-title .t-big { background: none; color: #fff; -webkit-text-fill-color: #fff; }
+html.is-pdf .s-cover .cover-glow { z-index: 2; opacity: .55; }
+html.is-pdf .s-cover .cover-tread { z-index: 2; }

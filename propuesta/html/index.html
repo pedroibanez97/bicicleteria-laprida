@@ -1,0 +1,1628 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bicicletería Laprida — Propuesta de plataforma integral</title>
+<meta name="description" content="Propuesta comercial: todo el negocio de Bicicletería Laprida en una sola plataforma. Tienda online, local, stock, compras, caja, clientes e inteligencia artificial.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" type="image/webp" href="assets/img/lp-logo.webp">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/ui.css">
+<link rel="stylesheet" href="css/slides.css">
+<link rel="stylesheet" href="css/print.css">
+<script>
+  /* Antes de pintar: modo presentación en pantallas anchas, modo documento en el resto. */
+  (function () {
+    var d = document.documentElement; d.classList.add('js');
+    var q = '(min-width: 1000px) and (min-height: 560px) and (min-aspect-ratio: 5/4)';
+    if (/[?&]pdf\b/.test(location.search)) d.classList.add('deck', 'is-pdf');
+    else if (window.matchMedia && matchMedia(q).matches) d.classList.add('deck');
+  })();
+</script>
+</head>
+<body>
+<!--SPRITE:START--><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><!-- Íconos: Tabler Icons (MIT, ver assets/icons/LICENSE-tabler-icons.txt) + íconos de interfaz propios --><symbol id="i-address-book" viewBox="0 0 24 24"><path d="M20 6v12a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2" /> <path d="M10 16h6" /> <path d="M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M4 8h3" /> <path d="M4 12h3" /> <path d="M4 16h3" /></symbol><symbol id="i-adjustments" viewBox="0 0 24 24"><path d="M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /> <path d="M6 4v4" /> <path d="M6 12v8" /> <path d="M10 16a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /> <path d="M12 4v10" /> <path d="M12 18v2" /> <path d="M16 7a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /> <path d="M18 4v1" /> <path d="M18 9v11" /></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 3 19.5h18z"/><path d="M12 10v4.5"/><path d="M12 17.2v.01"/></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol><symbol id="i-arrows-exchange" viewBox="0 0 24 24"><path d="M7 10h14l-4 -4" /> <path d="M17 14h-14l4 4" /></symbol><symbol id="i-automation" viewBox="0 0 24 24"><path d="M13 20.693c-.905 .628 -2.36 .292 -2.675 -1.01a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.492 .362 1.716 2.219 .674 3.03" /> <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M17 22l5 -3l-5 -3l0 6" /></symbol><symbol id="i-barcode" viewBox="0 0 24 24"><path d="M4 7v-1a2 2 0 0 1 2 -2h2" /> <path d="M4 17v1a2 2 0 0 0 2 2h2" /> <path d="M16 4h2a2 2 0 0 1 2 2v1" /> <path d="M16 20h2a2 2 0 0 0 2 -2v-1" /> <path d="M14 9v6" /> <path d="M17 9v6" /> <path d="M11 9h-1v6h1v-6" /> <path d="M7 9v6" /></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" /> <path d="M9 17v1a3 3 0 0 0 6 0v-1" /></symbol><symbol id="i-bike" viewBox="0 0 24 24"><path d="M2 18a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M16 18a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M12 19v-4l-3 -3l5 -4l2 3h3" /> <path d="M13.007 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /></symbol><symbol id="i-building-store" viewBox="0 0 24 24"><path d="M3 21l18 0" /> <path d="M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4" /> <path d="M5 21l0 -10.15" /> <path d="M19 21l0 -10.15" /> <path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /></symbol><symbol id="i-building-warehouse" viewBox="0 0 24 24"><path d="M3 21v-13l9 -4l9 4v13" /> <path d="M13 13h4v8h-10v-6h6" /> <path d="M13 21v-9a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v3" /></symbol><symbol id="i-calendar-time" viewBox="0 0 24 24"><path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" /> <path d="M14 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M15 3v4" /> <path d="M7 3v4" /> <path d="M3 11h16" /> <path d="M18 16.496v1.504l1 1" /></symbol><symbol id="i-cash" viewBox="0 0 24 24"><path d="M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3" /> <path d="M7 10a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -8" /> <path d="M12 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /></symbol><symbol id="i-cash-register" viewBox="0 0 24 24"><path d="M21 15h-2.5c-.398 0 -.779 .158 -1.061 .439c-.281 .281 -.439 .663 -.439 1.061c0 .398 .158 .779 .439 1.061c.281 .281 .663 .439 1.061 .439h1c.398 0 .779 .158 1.061 .439c.281 .281 .439 .663 .439 1.061c0 .398 -.158 .779 -.439 1.061c-.281 .281 -.663 .439 -1.061 .439h-2.5" /> <path d="M19 21v1m0 -8v1" /> <path d="M13 21h-7c-.53 0 -1.039 -.211 -1.414 -.586c-.375 -.375 -.586 -.884 -.586 -1.414v-10c0 -.53 .211 -1.039 .586 -1.414c.375 -.375 .884 -.586 1.414 -.586h2m12 3.12v-1.12c0 -.53 -.211 -1.039 -.586 -1.414c-.375 -.375 -.884 -.586 -1.414 -.586h-2" /> <path d="M16 10v-6c0 -.53 -.211 -1.039 -.586 -1.414c-.375 -.375 -.884 -.586 -1.414 -.586h-4c-.53 0 -1.039 .211 -1.414 .586c-.375 .375 -.586 .884 -.586 1.414v6m8 0h-8m8 0h1m-9 0h-1" /> <path d="M8 14v.01" /> <path d="M8 17v.01" /> <path d="M12 13.99v.01" /> <path d="M12 17v.01" /></symbol><symbol id="i-chart-bar" viewBox="0 0 24 24"><path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" /> <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" /> <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" /> <path d="M4 20h14" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-checklist" viewBox="0 0 24 24"><path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" /> <path d="M14 19l2 2l4 -4" /> <path d="M9 8h4" /> <path d="M9 12h2" /></symbol><symbol id="i-clipboard-check" viewBox="0 0 24 24"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /> <path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /> <path d="M9 14l2 2l4 -4" /></symbol><symbol id="i-clipboard-list" viewBox="0 0 24 24"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /> <path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /> <path d="M9 12l.01 0" /> <path d="M13 12l2 0" /> <path d="M9 16l.01 0" /> <path d="M13 16l2 0" /></symbol><symbol id="i-cloud-check" viewBox="0 0 24 24"><path d="M11 18.004h-4.343c-2.572 -.004 -4.657 -2.011 -4.657 -4.487c0 -2.475 2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.388 0 2.585 .82 3.138 2.007" /> <path d="M15 19l2 2l4 -4" /></symbol><symbol id="i-credit-card" viewBox="0 0 24 24"><path d="M3 8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -8" /> <path d="M3 10l18 0" /> <path d="M7 15l.01 0" /> <path d="M11 15l2 0" /></symbol><symbol id="i-database" viewBox="0 0 24 24"><path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" /> <path d="M4 6v6a8 3 0 0 0 16 0v-6" /> <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></symbol><symbol id="i-device-mobile" viewBox="0 0 24 24"><path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14" /> <path d="M11 4h2" /> <path d="M12 17v.01" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 10.5 5 5 5-5"/><path d="M5 19.5h14"/></symbol><symbol id="i-file-invoice" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4" /> <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /> <path d="M9 7l1 0" /> <path d="M9 13l6 0" /> <path d="M13 17l2 0" /></symbol><symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M18.9 7a8 8 0 0 1 1.1 5v1a6 6 0 0 0 .8 3" /> <path d="M8 11a4 4 0 0 1 8 0v1a10 10 0 0 0 2 6" /> <path d="M12 11v2a14 14 0 0 0 2.5 8" /> <path d="M8 15a18 18 0 0 0 1.8 6" /> <path d="M4.9 19a22 22 0 0 1 -.9 -7v-1a8 8 0 0 1 12 -6.95" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /> <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M13.41 10.59l2.59 -2.59" /> <path d="M7 12a5 5 0 0 1 5 -5" /></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.4"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.4"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.4"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.4"/></symbol><symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /> <path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25" /> <path d="M12.5 15.5l2 2" /> <path d="M15 13l2 2" /></symbol><symbol id="i-helmet" viewBox="0 0 24 24"><path d="M12 4a9 9 0 0 1 5.656 16h-11.312a9 9 0 0 1 5.656 -16" /> <path d="M20 9h-8.8a1 1 0 0 0 -.968 1.246c.507 2 1.596 3.418 3.268 4.254c2 1 4.333 1.5 7 1.5" /></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><path d="M12 7.8v.01"/></symbol><symbol id="i-layers-subtract" viewBox="0 0 24 24"><path d="M8 6a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8" /> <path d="M16 16v2a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h2" /></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M9 15l6 -6" /> <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" /> <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" /></symbol><symbol id="i-lock" viewBox="0 0 24 24"><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" /> <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /> <path d="M8 11v-4a4 4 0 1 1 8 0v4" /></symbol><symbol id="i-map-pin-check" viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M11.87 21.48a1.992 1.992 0 0 1 -1.283 -.58l-4.244 -4.243a8 8 0 1 1 13.355 -3.474" /> <path d="M15 19l2 2l4 -4" /></symbol><symbol id="i-message-chatbot" viewBox="0 0 24 24"><path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12" /> <path d="M9.5 9h.01" /> <path d="M14.5 9h.01" /> <path d="M9.5 13a3.5 3.5 0 0 0 5 0" /></symbol><symbol id="i-package-export" viewBox="0 0 24 24"><path d="M12 21l-8 -4.5v-9l8 -4.5l8 4.5v4.5" /> <path d="M12 12l8 -4.5" /> <path d="M12 12v9" /> <path d="M12 12l-8 -4.5" /> <path d="M15 18h7" /> <path d="M19 15l3 3l-3 3" /></symbol><symbol id="i-packages" viewBox="0 0 24 24"><path d="M7 16.5l-5 -3l5 -3l5 3v5.5l-5 3l0 -5.5" /> <path d="M2 13.5v5.5l5 3" /> <path d="M7 16.545l5 -3.03" /> <path d="M17 16.5l-5 -3l5 -3l5 3v5.5l-5 3l0 -5.5" /> <path d="M12 19l5 3" /> <path d="M17 16.5l5 -3" /> <path d="M12 13.5v-5.5l-5 -3l5 -3l5 3v5.5" /> <path d="M7 5.03v5.455" /> <path d="M12 8l5 -3" /></symbol><symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25" /> <path d="M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></symbol><symbol id="i-percentage" viewBox="0 0 24 24"><path d="M16 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M6 7a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M6 18l12 -12" /></symbol><symbol id="i-plug-connected" viewBox="0 0 24 24"><path d="M7 12l5 5l-1.5 1.5a3.536 3.536 0 1 1 -5 -5l1.5 -1.5" /> <path d="M17 12l-5 -5l1.5 -1.5a3.536 3.536 0 1 1 5 5l-1.5 1.5" /> <path d="M3 21l2.5 -2.5" /> <path d="M18.5 5.5l2.5 -2.5" /> <path d="M10 11l-2 2" /> <path d="M13 14l-2 2" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol><symbol id="i-presentation-analytics" viewBox="0 0 24 24"><path d="M9 12v-4" /> <path d="M15 12v-2" /> <path d="M12 12v-1" /> <path d="M3 4h18" /> <path d="M4 4v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-10" /> <path d="M12 16v4" /> <path d="M9 20h6" /></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2" /></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" /> <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" /></symbol><symbol id="i-report-analytics" viewBox="0 0 24 24"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /> <path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /> <path d="M9 17v-5" /> <path d="M12 17v-1" /> <path d="M15 17v-3" /></symbol><symbol id="i-robot" viewBox="0 0 24 24"><path d="M6 6a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -4" /> <path d="M12 2v2" /> <path d="M9 12v9" /> <path d="M15 12v9" /> <path d="M5 16l4 -2" /> <path d="M15 14l4 2" /> <path d="M9 18h6" /> <path d="M10 8v.01" /> <path d="M14 8v.01" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /> <path d="M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4" /> <path d="M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol><symbol id="i-settings-cog" viewBox="0 0 24 24"><path d="M12.003 21c-.732 .001 -1.465 -.438 -1.678 -1.317a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c.886 .215 1.325 .957 1.318 1.694" /> <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M19.001 15.5v1.5" /> <path d="M19.001 21v1.5" /> <path d="M22.032 17.25l-1.299 .75" /> <path d="M17.27 20l-1.3 .75" /> <path d="M15.97 17.25l1.3 .75" /> <path d="M20.733 20l1.3 .75" /></symbol><symbol id="i-shield-lock" viewBox="0 0 24 24"><path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" /> <path d="M11 11a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M12 12l0 2.5" /></symbol><symbol id="i-shopping-bag" viewBox="0 0 24 24"><path d="M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304" /> <path d="M9 11v-5a3 3 0 0 1 6 0v5" /></symbol><symbol id="i-shopping-cart" viewBox="0 0 24 24"><path d="M4 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M15 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M17 17h-11v-14h-2" /> <path d="M6 5l14 1l-1 7h-13" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2m0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2m-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 17.75l-6.172 3.245l1.179 -6.873l-5 -4.867l6.9 -1l3.086 -6.253l3.086 6.253l6.9 1l-5 4.867l1.179 6.873l-6.158 -3.245" /></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3" /></symbol><symbol id="i-tools" viewBox="0 0 24 24"><path d="M3 21h4l13 -13a1.5 1.5 0 0 0 -4 -4l-13 13v4" /> <path d="M14.5 5.5l4 4" /> <path d="M12 8l-5 -5l-4 4l5 5" /> <path d="M7 8l-1.5 1.5" /> <path d="M16 12l5 5l-4 4l-5 -5" /> <path d="M16 17l-1.5 1.5" /></symbol><symbol id="i-truck" viewBox="0 0 24 24"><path d="M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M5 17h-2v-11a1 1 0 0 1 1 -1h9v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5" /></symbol><symbol id="i-truck-delivery" viewBox="0 0 24 24"><path d="M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /> <path d="M5 17h-2v-4m-1 -8h11v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5" /> <path d="M3 9l4 0" /></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/></symbol><symbol id="i-user-heart" viewBox="0 0 24 24"><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" /> <path d="M6 21v-2a4 4 0 0 1 4 -4h.5" /> <path d="M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /> <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /></symbol><symbol id="i-wallet" viewBox="0 0 24 24"><path d="M17 8v-3a1 1 0 0 0 -1 -1h-10a2 2 0 0 0 0 4h12a1 1 0 0 1 1 1v3m0 4v3a1 1 0 0 1 -1 1h-12a2 2 0 0 1 -2 -2v-12" /> <path d="M20 12v4h-4a2 2 0 0 1 0 -4h4" /></symbol><symbol id="i-wheel" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /> <path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M3 12h6" /> <path d="M15 12h6" /> <path d="M13.6 9.4l3.4 -4.8" /> <path d="M10.4 14.6l-3.4 4.8" /> <path d="M7 4.6l3.4 4.8" /> <path d="M13.6 14.6l3.4 4.8" /></symbol><symbol id="i-world-www" viewBox="0 0 24 24"><path d="M19.5 7a9 9 0 0 0 -7.5 -4a8.991 8.991 0 0 0 -7.484 4" /> <path d="M11.5 3a16.989 16.989 0 0 0 -1.826 4" /> <path d="M12.5 3a16.989 16.989 0 0 1 1.828 4" /> <path d="M19.5 17a9 9 0 0 1 -7.5 4a8.991 8.991 0 0 1 -7.484 -4" /> <path d="M11.5 21a16.989 16.989 0 0 1 -1.826 -4" /> <path d="M12.5 21a16.989 16.989 0 0 0 1.828 -4" /> <path d="M2 10l1 4l1.5 -4l1.5 4l1 -4" /> <path d="M17 10l1 4l1.5 -4l1.5 4l1 -4" /> <path d="M9.5 10l1 4l1.5 -4l1.5 4l1 -4" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></symbol></svg><!--SPRITE:END-->
+
+<a class="skip-link" href="#portada">Ir al contenido</a>
+
+<header class="topbar" aria-label="Navegación de la propuesta">
+  <a class="brandmark" href="#portada" data-goto="portada" aria-label="Ir a la portada">
+    <img src="assets/img/lp-logo.webp" alt="" width="64" height="64">
+    <span><span class="t1">Bicicletería Laprida</span><span class="t2">Propuesta · Plataforma integral</span></span>
+  </a>
+  <p class="chapter-label" aria-live="polite"><b data-chapter-num>01</b><span data-chapter-title>Portada</span></p>
+  <div class="top-actions">
+    <button class="btn-ghost" type="button" data-toc-open aria-haspopup="dialog" aria-controls="toc">
+      <svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg><span>Índice</span>
+    </button>
+    <a class="btn-ghost btn-solid" href="../pdf/propuesta-bicicleteria-laprida.pdf" download>
+      <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span>PDF</span><span class="lbl-long">&nbsp;de la propuesta</span>
+    </a>
+  </div>
+</header>
+
+<main class="deck-root" id="deck">
+<!-- ======================================================================
+     01 · PORTADA
+     ====================================================================== -->
+<section class="slide s-cover" id="portada" data-chapter="01" data-title="Portada" data-act="Inicio" data-desc="Todo el negocio en una sola plataforma" aria-label="Portada">
+  <div class="bg" aria-hidden="true">
+    <div class="cover-glow"></div>
+    <div class="cover-topo"></div>
+    <img class="cover-bike" src="assets/img/hero-ruta-negra.webp" alt="" width="2200" height="1554" fetchpriority="high">
+    <div class="cover-tread"></div>
+  </div>
+  <div class="frame">
+    <div class="cover-grid">
+      <div class="cover-brand r" style="--i:0">
+        <img src="assets/img/lp-logo.webp" alt="Logo de Bicicletería Laprida" width="640" height="640">
+        <p class="kicker">Propuesta comercial<span class="sep"></span>Diciembre 2026</p>
+      </div>
+      <h1 class="cover-title">
+        <span class="t-small r" style="--i:1">Bicicletería</span>
+        <span class="t-big r" style="--i:2">Laprida</span>
+      </h1>
+      <p class="cover-claim r" style="--i:3">Todo el negocio<br><span class="hl">en una sola plataforma.</span></p>
+      <p class="lead cover-lead r" style="--i:4">Tienda online, local, stock, compras, caja y clientes, conectados. Con herramientas inteligentes para ordenar el inventario desde el primer día.</p>
+      <ul class="cover-spec r" style="--i:5" aria-label="Áreas que conecta la plataforma">
+        <li><svg class="ic"><use href="#i-shopping-cart"/></svg>Tienda online</li>
+        <li><svg class="ic"><use href="#i-building-store"/></svg>Local</li>
+        <li><svg class="ic"><use href="#i-packages"/></svg>Stock</li>
+        <li><svg class="ic"><use href="#i-file-invoice"/></svg>Compras</li>
+        <li><svg class="ic"><use href="#i-cash-register"/></svg>Caja</li>
+        <li><svg class="ic"><use href="#i-users"/></svg>Clientes</li>
+        <li><svg class="ic"><use href="#i-sparkles"/></svg>IA</li>
+      </ul>
+    </div>
+    <span class="tag cover-tag">Imagen ilustrativa</span>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     02 · LA OPORTUNIDAD
+     ====================================================================== -->
+<section class="slide s-opportunity" id="oportunidad" data-chapter="02" data-title="La oportunidad" data-act="Punto de partida" data-desc="El local, su identidad y el próximo paso" aria-label="El negocio tiene una nueva oportunidad">
+  <div class="frame">
+    <div class="opp-grid">
+      <div class="opp-text">
+        <p class="kicker r" style="--i:0"><span class="num">02</span>El punto de partida</p>
+        <h2 class="h1 r" style="--i:1">Lo más difícil ya existe: <span class="hl">un local con identidad propia.</span></h2>
+        <p class="lead r" style="--i:2">Un salón amplio con bicicletas en exhibición, una pared completa de accesorios, depósito propio y atención especializada en Laprida 165, Venado Tuerto.</p>
+        <blockquote class="opp-quote r" style="--i:3">
+          <p>«Donde cada bicicleta tiene una historia y cada cliente es parte de la nuestra».</p>
+          <cite>Cartel del local</cite>
+        </blockquote>
+        <div class="opp-chance r" style="--i:4">
+          <p class="kicker">La oportunidad</p>
+          <p class="body">Llevar la calidad del local a la gestión diaria y al canal digital: que <b class="strong">mostrador, depósito, compras y tienda online</b> funcionen como un solo negocio, con la información al día.</p>
+        </div>
+      </div>
+      <div class="opp-mosaic">
+        <figure class="ph m-facade r-pop r" style="--i:2">
+          <img src="assets/img/lp-fachada.webp" alt="Fachada de Bicicletería Laprida de noche, con el logo iluminado" width="1800" height="1274">
+          <span class="tag tag--real">Foto real · Laprida</span>
+        </figure>
+        <figure class="ph m-wall r-pop r" style="--i:3">
+          <img src="assets/img/lp-pared-bicis.webp" alt="Pared del salón con bicicletas colgadas e iluminación lineal" width="1800" height="813" loading="lazy">
+        </figure>
+        <figure class="ph m-acc r-pop r" style="--i:4">
+          <img src="assets/img/lp-accesorios.webp" alt="Pared de accesorios con manubrios, puños y repuestos de colores" width="1800" height="680" loading="lazy">
+        </figure>
+        <figure class="ph m-salon r-pop r" style="--i:5">
+          <img src="assets/img/lp-salon.webp" alt="Pasillo central del salón con bicicletas a ambos lados e indumentaria" width="1800" height="1635" loading="lazy">
+        </figure>
+        <figure class="ph m-video r-pop r" style="--i:6">
+          <video data-src="assets/video/lp-recorrido.mp4" poster="assets/video/lp-recorrido.jpg" muted loop playsinline preload="none" aria-label="Recorrido en video por el salón de Laprida"></video>
+          <span class="tag tag--real tr">Video · @bicicleteria_laprida</span>
+        </figure>
+        <figure class="ph m-frames r-pop r" style="--i:7">
+          <img src="assets/img/lp-cuadros.webp" alt="Cuadros de bicicleta exhibidos en diagonal sobre panel negro" width="820" height="619" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     03 · EL DESAFÍO
+     ====================================================================== -->
+<section class="slide s-challenge on-light" id="desafio" data-chapter="03" data-title="El desafío" data-act="Punto de partida" data-desc="Cuando la información está separada" aria-label="El desafío: información separada">
+  <div class="frame">
+    <div class="ch-grid">
+      <div class="ch-side">
+        <p class="kicker r" style="--i:0"><span class="num">03</span>El desafío</p>
+        <h2 class="h1 r" style="--i:1">Cuando la información está separada, <span class="hl">todo lleva más trabajo.</span></h2>
+        <p class="lead r" style="--i:2">Un comercio con mucha mercadería, venta en el local y por internet, y varios proveedores necesita que todo hable el mismo idioma.</p>
+        <figure class="ph ch-photo r-fade r" style="--i:3">
+          <img src="assets/img/macro-cadena.webp" alt="" width="1600" height="1068" loading="lazy">
+          <figcaption class="cap">Cada pieza importa. Y todas se mueven juntas.</figcaption>
+          <span class="tag tr">Imagen ilustrativa</span>
+        </figure>
+      </div>
+      <div class="ch-compare" role="table" aria-label="Comparación: sin una plataforma y con la plataforma">
+        <div class="ch-row ch-th" role="row">
+          <span role="columnheader"></span>
+          <span role="columnheader"><svg class="ic"><use href="#i-x"/></svg>Sin una plataforma</span>
+          <span role="columnheader"><svg class="ic"><use href="#i-check"/></svg>Con la plataforma</span>
+        </div>
+        <div class="ch-row r" style="--i:3" role="row"><b role="rowheader">Inventario</b><span role="cell">Stock en planillas, cuadernos o de memoria.</span><span role="cell">Un solo stock, al día, para el local y la web.</span></div>
+        <div class="ch-row r" style="--i:4" role="row"><b role="rowheader">Local y web</b><span role="cell">Se ofrece online algo que ya se vendió en el mostrador.</span><span role="cell">Cada venta descuenta stock en todos los canales.</span></div>
+        <div class="ch-row r" style="--i:5" role="row"><b role="rowheader">Carga de productos</b><span role="cell">Meses tipeando artículos uno por uno.</span><span role="cell">Planillas importadas y facturas leídas con IA.</span></div>
+        <div class="ch-row r" style="--i:6" role="row"><b role="rowheader">Compras y costos</b><span role="cell">Costos viejos y facturas guardadas en una carpeta.</span><span role="cell">Cada compra actualiza stock y costos.</span></div>
+        <div class="ch-row r" style="--i:7" role="row"><b role="rowheader">Caja</b><span role="cell">Cierres a mano, difíciles de controlar.</span><span role="cell">Apertura, cierre y diferencias por turno.</span></div>
+        <div class="ch-row r" style="--i:8" role="row"><b role="rowheader">Información</b><span role="cell">Datos repartidos entre planillas y mensajes.</span><span role="cell">Ventas, stock y pedidos en un mismo panel.</span></div>
+      </div>
+    </div>
+    <p class="note ch-note r" style="--i:9"><svg class="ic"><use href="#i-info"/></svg><span>Son situaciones habituales en comercios con mucha mercadería. El relevamiento confirmará cuáles aplican hoy a Laprida y con qué prioridad.</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     04 · LA VISIÓN: TODO EL NEGOCIO EN UNA SOLA PLATAFORMA
+     ====================================================================== -->
+<section class="slide s-vision" id="vision" data-chapter="04" data-title="Todo en una plataforma" data-act="Punto de partida" data-desc="Todo el negocio en una sola plataforma" aria-label="La visión: todo el negocio en una sola plataforma">
+  <div class="bg" aria-hidden="true"><div class="vision-topo"></div></div>
+  <div class="frame">
+    <div class="vi-grid">
+      <div class="vi-text">
+        <p class="kicker r" style="--i:0"><span class="num">04</span>La visión</p>
+        <h2 class="display vi-title r" style="--i:1">Todo el negocio<br><span class="hl">en una sola</span><br>plataforma.</h2>
+        <p class="lead r" style="--i:2">No es una página web. Es el sistema donde Laprida vende, compra, controla su stock y administra el día a día.</p>
+        <ul class="vi-principles">
+          <li class="r" style="--i:3"><svg class="ic"><use href="#i-packages"/></svg><span><b class="strong">Un solo stock.</b> Lo que se vende en el mostrador se descuenta también de la tienda online.</span></li>
+          <li class="r" style="--i:4"><svg class="ic"><use href="#i-user-heart"/></svg><span><b class="strong">Un solo cliente.</b> Compras y pedidos de todos los canales en una misma ficha.</span></li>
+          <li class="r" style="--i:5"><svg class="ic"><use href="#i-sparkles"/></svg><span><b class="strong">Menos trabajo manual.</b> Importaciones, facturas con IA y automatizaciones resuelven lo repetitivo.</span></li>
+        </ul>
+      </div>
+      <div class="orbit r-fade r" style="--i:2" role="img" aria-label="Diagrama: ocho módulos de la primera etapa y dos de la hoja de ruta, conectados a una base central y rodeados por la inteligencia artificial">
+        <svg class="orbit-svg" viewBox="-100 -100 200 200" aria-hidden="true">
+          <defs><path id="ia-ring" d="M -93 0 A 93 93 0 1 1 93 0 A 93 93 0 1 1 -93 0"/></defs>
+          <circle class="ring-ia" r="93"/>
+          <text class="ring-label"><textPath href="#ia-ring" startOffset="2%">INTELIGENCIA ARTIFICIAL · ORDENA STOCK, COMPRAS Y FACTURAS · CON REVISIÓN · </textPath></text>
+          <circle class="ring-mid" r="76"/>
+          <g class="spokes">
+            <line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(0)"/><line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(36)"/>
+            <line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(72)"/><line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(108)"/>
+            <line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(144)"/><line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(180)"/>
+            <line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(216)"/><line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(252)"/>
+            <line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(288)"/><line x1="0" y1="-30" x2="0" y2="-64" transform="rotate(324)"/>
+          </g>
+          <circle class="core-pulse" r="30"/>
+          <circle class="core" r="27"/>
+        </svg>
+        <div class="orbit-core"><b>Base central</b><span>Un dato, una vez.<br>Para todo el negocio.</span></div>
+        <span class="orbit-node" style="--a:0deg"><i><svg class="ic"><use href="#i-shopping-cart"/></svg></i>Tienda online</span>
+        <span class="orbit-node" style="--a:36deg"><i><svg class="ic"><use href="#i-cash-register"/></svg></i>Punto de venta</span>
+        <span class="orbit-node" style="--a:72deg"><i><svg class="ic"><use href="#i-packages"/></svg></i>Stock</span>
+        <span class="orbit-node" style="--a:108deg"><i><svg class="ic"><use href="#i-file-invoice"/></svg></i>Compras</span>
+        <span class="orbit-node" style="--a:144deg"><i><svg class="ic"><use href="#i-cash"/></svg></i>Caja</span>
+        <span class="orbit-node" style="--a:180deg"><i><svg class="ic"><use href="#i-heart-handshake"/></svg></i>Clientes y pedidos</span>
+        <span class="orbit-node" style="--a:216deg"><i><svg class="ic"><use href="#i-gauge"/></svg></i>Panel</span>
+        <span class="orbit-node" style="--a:252deg"><i><svg class="ic"><use href="#i-automation"/></svg></i>Automatizaciones</span>
+        <span class="orbit-node fut" style="--a:288deg"><i><svg class="ic"><use href="#i-tools"/></svg></i>Taller</span>
+        <span class="orbit-node fut" style="--a:324deg"><i><svg class="ic"><use href="#i-receipt"/></svg></i>Facturación</span>
+        <p class="orbit-legend"><span><i class="d-e1"></i>Etapa 1</span><span><i class="d-rm"></i>Hoja de ruta</span></p>
+      </div>
+    </div>
+    <ol class="vi-chain r" style="--i:6" aria-label="Recorrido de la información">
+      <li>Tienda online</li><li>Local</li><li>Stock</li><li>Compras</li><li>Proveedores</li><li>Caja</li><li>Clientes</li><li>Pedidos</li><li>Panel</li>
+    </ol>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     05 · TIENDA ONLINE (vidriera)
+     ====================================================================== -->
+<section class="slide s-shop" id="ecommerce" data-chapter="05" data-title="Tienda online" data-act="La plataforma" data-desc="Una tienda propia, conectada al stock real" aria-label="Tienda online">
+  <div class="bg" aria-hidden="true"><div class="shop-glow"></div></div>
+  <div class="frame">
+    <div class="shop-grid">
+      <div class="shop-text">
+        <p class="kicker r" style="--i:0"><span class="num">05</span>Tienda online<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Vender también cuando el cliente <span class="hl">no está en el local.</span></h2>
+        <p class="lead r" style="--i:2">Una tienda propia, con la identidad de Laprida y conectada al mismo stock del local. Rápida en el celular, clara en la computadora.</p>
+        <p class="why r" style="--i:3"><b>Resuelve</b><span>Vender por internet sin cargar dos veces los productos ni ofrecer algo que ya se vendió.</span></p>
+        <div class="shop-groups">
+          <div class="r" style="--i:4"><p class="kicker">Descubrir y elegir</p><p class="small">Bicicletas y accesorios · marcas y categorías · filtros por rodado, talle y uso · fichas con variantes y stock real</p></div>
+          
+          <div class="r" style="--i:6"><p class="kicker">Pedir</p><p class="small">Carrito y pedido · retiro en el local o envío a coordinar · cuenta del cliente e historial</p></div>
+        </div>
+      </div>
+      <div class="shop-devices">
+        <div class="device browser shop-laptop r-pop r" style="--i:2">
+          <div class="chrome"><i></i><i></i><i></i><span class="url">bicicleterialaprida.com.ar</span></div>
+          <div class="screen" style="--ar:16/10.4">
+            <div class="ui light" style="--cols:64">
+              <div class="st-head">
+                <span class="st-logo"><img src="assets/img/lp-logo.webp" alt="">Laprida</span>
+                <nav class="st-nav"><span class="on">Bicicletas</span><span>Accesorios</span><span>Indumentaria</span><span>Repuestos</span><span>Marcas</span></nav>
+                <span class="st-icons"><span class="st-search"><svg class="ic"><use href="#i-search"/></svg>¿Qué estás buscando?</span><svg class="ic"><use href="#i-user"/></svg><span class="st-cart"><svg class="ic"><use href="#i-shopping-bag"/></svg><b>2</b></span></span>
+              </div>
+              <div class="sh-hero">
+                <img src="assets/img/eco-hero-llanura.webp" alt="" loading="lazy">
+                <div class="sh-hero-copy">
+                  <span class="sh-eyebrow">Temporada de verano</span>
+                  <p class="sh-h">Encontrá tu<br>próxima bici.</p>
+                  <span class="row" style="--gap:.6em"><span class="u-btn pri">Ver bicicletas</span><span class="u-btn">Accesorios</span></span>
+                </div>
+              </div>
+              <div class="sh-cats">
+                <span><img src="assets/img/cat-mtb.webp" alt="" loading="lazy"><b>MTB</b></span>
+                <span><img src="assets/img/cat-ruta.webp" alt="" loading="lazy"><b>Ruta</b></span>
+                <span><img src="assets/img/cat-urbana.webp" alt="" loading="lazy"><b>Urbanas</b></span>
+                <span><img src="assets/img/cat-ebike.webp" alt="" loading="lazy"><b>Eléctricas</b></span>
+                <span><img src="assets/img/cat-infantil.webp" alt="" loading="lazy"><b>Infantiles</b></span>
+                <span><img src="assets/img/cat-accesorios.webp" alt="" loading="lazy"><b>Accesorios</b></span>
+              </div>
+              <div class="sh-brands">
+                <span class="u-label">Marcas</span>
+                <img src="assets/img/marca-polygon.png" alt="Polygon" loading="lazy">
+                <img src="assets/img/marca-venzo.png" alt="Venzo" loading="lazy">
+                <img src="assets/img/marca-raleigh.png" alt="Raleigh" loading="lazy">
+                <img src="assets/img/marca-giro.png" alt="Giro" loading="lazy">
+                <img src="assets/img/marca-fox.png" alt="Fox" loading="lazy">
+                <img src="assets/img/marca-spy.png" alt="SPY" loading="lazy">
+              </div>
+              <span class="demo-stamp">Mockup · fotos de portada ilustrativas</span>
+            </div>
+          </div>
+        </div>
+        <div class="device phone shop-phone r-pop r" style="--i:4">
+          <span class="island"></span>
+          <div class="screen">
+            <div class="ui light" style="--cols:22">
+              <div class="m-status"><span>9:41</span><span>5G<i></i></span></div>
+              <div class="shm-head"><span class="st-logo"><img src="assets/img/lp-logo.webp" alt="">Laprida</span><span class="st-cart"><svg class="ic"><use href="#i-shopping-bag"/></svg><b>2</b></span></div>
+              <div class="shm-search"><svg class="ic"><use href="#i-search"/></svg>Bici para ruta, talle M…</div>
+              <div class="shm-hero"><img src="assets/img/eco-hero-pov.webp" alt="" loading="lazy"><p>Salí a rodar<br>este verano.</p></div>
+              <div class="shm-chips"><span class="u-chip on">MTB</span><span class="u-chip">Ruta</span><span class="u-chip">Urbanas</span><span class="u-chip">Eléctricas</span></div>
+              <p class="shm-sec">Destacados</p>
+              <div class="shm-cards">
+                <div class="st-card"><div class="img"><img src="assets/img/pr-xtrada7.webp" alt="" loading="lazy"></div><span class="nm">Polygon Xtrada 7 · R29</span><span class="st-stock">Disponible</span></div>
+                <div class="st-card"><div class="img"><img src="assets/img/pr-giro-radix.webp" alt="" loading="lazy"></div><span class="nm">Casco Giro Radix</span><span class="st-stock low">Últimas 2</span></div>
+              </div>
+              <div class="m-tabbar"><span class="on"><svg class="ic"><use href="#i-building-store"/></svg>Tienda</span><span><svg class="ic"><use href="#i-search"/></svg>Buscar</span><span><svg class="ic"><use href="#i-clipboard-list"/></svg>Pedidos</span><span><svg class="ic"><use href="#i-user"/></svg>Cuenta</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     05b · DEL CATÁLOGO AL PEDIDO
+     ====================================================================== -->
+<section class="slide s-buy on-light" id="ecommerce-compra" data-chapter="05" data-title="Del catálogo al pedido" data-act="La plataforma" data-desc="Catálogo, ficha de producto y pedido" aria-label="Del catálogo al pedido">
+  <div class="frame">
+    <div class="buy-head">
+      <p class="kicker r" style="--i:0"><span class="num">05</span>Tienda online<span class="sep"></span>Comprar<span class="scope">Etapa 1</span></p>
+      <h2 class="h1 r" style="--i:1">Del catálogo al pedido, <span class="hl">sin vueltas.</span></h2>
+    </div>
+    <div class="buy-grid">
+      <figure class="buy-col">
+        <div class="device browser buy-catalog r-pop r" style="--i:2">
+          <div class="chrome"><i></i><i></i><i></i><span class="url">bicicleterialaprida.com.ar/bicicletas/mtb</span></div>
+          <div class="screen" style="--ar:16/11">
+            <div class="ui light" style="--cols:60">
+              <div class="st-head"><span class="st-logo"><img src="assets/img/lp-logo.webp" alt="">Laprida</span><nav class="st-nav"><span class="on">Bicicletas</span><span>Accesorios</span><span>Indumentaria</span><span>Repuestos</span></nav><span class="st-icons"><svg class="ic"><use href="#i-search"/></svg><span class="st-cart"><svg class="ic"><use href="#i-shopping-bag"/></svg><b>2</b></span></span></div>
+              <div class="cat-wrap">
+                <aside class="cat-filters">
+                  <p class="u-h" style="font-size:.95em">Bicicletas MTB <small>6 resultados</small></p>
+                  <div><p class="u-label">Tipo de uso</p><span class="u-chip on">MTB</span><span class="u-chip">Ruta</span><span class="u-chip">Urbana</span><span class="u-chip">Infantil</span></div>
+                  <div><p class="u-label">Marca</p><span class="u-chip">Polygon</span><span class="u-chip">Twitter</span><span class="u-chip">Venzo</span><span class="u-chip">Viking</span></div>
+                  <div><p class="u-label">Talle</p><span class="u-chip">S</span><span class="u-chip on">M</span><span class="u-chip">L</span><span class="u-chip">XL</span></div>
+                  <div><p class="u-label">Precio</p><span class="cat-range"><i></i></span></div>
+                  <div><p class="u-label">Disponibilidad</p><span class="cat-opt"><span class="u-check on"></span>En stock</span><span class="cat-opt"><span class="u-check"></span>Retiro en el local</span></div>
+                </aside>
+                <div class="cat-results">
+                  <div class="cat-sort"><span class="u-chip on">MTB ✕</span><span class="u-chip on">Talle M ✕</span><span class="u-muted" style="margin-left:auto;font-size:.62em">Ordenar: Destacados ▾</span></div>
+                  <div class="cat-cards">
+                    <div class="st-card"><div class="img"><img src="assets/img/pr-xtrada5.webp" alt="" loading="lazy"></div><span class="nm">Polygon Xtrada 5 · R29</span><span class="st-price">$ 1.150.000</span><span class="st-stock">Disponible · local y web</span></div>
+                    <div class="st-card"><div class="img"><img src="assets/img/pr-xtrada6.webp" alt="" loading="lazy"></div><span class="nm">Polygon Xtrada 6 · R29</span><span class="st-price">$ 1.390.000</span><span class="st-stock">Disponible</span></div>
+                    <div class="st-card"><div class="img"><img src="assets/img/pr-xtrada7.webp" alt="" loading="lazy"></div><span class="nm">Polygon Xtrada 7 · R29</span><span class="st-price">$ 1.690.000</span><span class="st-stock low">Últimas 2</span></div>
+                    <div class="st-card"><div class="img"><img src="assets/img/pr-leopard.webp" alt="" loading="lazy"></div><span class="nm">Twitter Leopard Pro · R29 carbono</span><span class="st-price">$ 3.200.000</span><span class="st-stock">Disponible</span></div>
+                    <div class="st-card"><div class="img"><img src="assets/img/pr-venzo.webp" alt="" loading="lazy"></div><span class="nm">Venzo · MTB</span><span class="st-price">$ 890.000</span><span class="st-stock out">Sin stock · Avisame</span></div>
+                    <div class="st-card"><div class="img"><img src="assets/img/pr-viking.webp" alt="" loading="lazy"></div><span class="nm">Viking X · Tuff 25</span><span class="st-price">$ 640.000</span><span class="st-stock">Disponible</span></div>
+                  </div>
+                </div>
+              </div>
+              <span class="demo-stamp">Precios y stock ficticios</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="buy-cap r" style="--i:5"><b>Catálogo</b> con filtros por uso, marca, talle y disponibilidad real.</figcaption>
+      </figure>
+      <figure class="buy-col">
+        <div class="device phone r-pop r" style="--i:3">
+          <span class="island"></span>
+          <div class="screen">
+            <div class="ui light">
+              <div class="m-status"><span>9:41</span><span>5G<i></i></span></div>
+              <div class="pd-img"><img src="assets/img/pr-xtrada6.webp" alt="" loading="lazy"><span class="pd-dots"><i class="on"></i><i></i><i></i></span></div>
+              <div class="pd-body">
+                <p class="pd-cat">Bicicletas · MTB · Polygon</p>
+                <p class="pd-name">Polygon Xtrada 6 · R29</p>
+                <p class="st-price pd-price">$ 1.390.000</p>
+                <p class="u-label">Talle · <b style="color:#111">M</b> <span class="pd-guide">Guía de talles</span></p>
+                <div class="row" style="--gap:.35em"><span class="st-size">S</span><span class="st-size on">M</span><span class="st-size">L</span><span class="st-size off">XL</span></div>
+                <p class="pd-stock-line"><span>S · 1</span><span>M · 3</span><span>L · 2</span><span class="off">XL · 0</span></p>
+                <span class="st-stock">Disponible · retiro en el local</span>
+                <span class="u-btn pri lg pd-cta"><svg class="ic"><use href="#i-shopping-bag"/></svg>Agregar al carrito</span>
+                <span class="pd-help"><svg class="ic"><use href="#i-message-chatbot"/></svg>¿Dudas con el talle? Consultá</span>
+              </div>
+              <span class="demo-stamp">Datos ficticios</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="buy-cap r" style="--i:6"><b>Ficha</b> con variantes, stock real por talle y ayuda para elegir.</figcaption>
+      </figure>
+      <figure class="buy-col">
+        <div class="device phone r-pop r" style="--i:4">
+          <span class="island"></span>
+          <div class="screen">
+            <div class="ui light">
+              <div class="m-status"><span>9:41</span><span>5G<i></i></span></div>
+              <div class="co-head"><svg class="ic"><use href="#i-arrow-left"/></svg><b>Finalizar pedido</b><svg class="ic"><use href="#i-lock"/></svg></div>
+              <div class="co-steps"><span class="done">1 · Datos</span><span class="on">2 · Entrega</span><span>3 · Pago</span></div>
+              <div class="co-body">
+                <p class="u-label">¿Cómo la recibís?</p>
+                <div class="co-opt on"><span class="co-radio"></span><div><b>Retiro en el local</b><small>Laprida 165 · te avisamos cuando esté listo</small></div><span class="co-price">Sin costo</span></div>
+                <div class="co-opt"><span class="co-radio"></span><div><b>Envío a domicilio</b><small>Se coordina con el local</small></div></div>
+                <p class="u-label">Medio de pago</p>
+                <div class="co-pay"><span class="on"><svg class="ic"><use href="#i-arrows-exchange"/></svg>Transferencia</span><span><svg class="ic"><use href="#i-building-store"/></svg>En el local</span><span class="soon"><svg class="ic"><use href="#i-credit-card"/></svg>Online<small>próximamente</small></span></div>
+                <div class="co-sum">
+                  <p><span>Polygon Xtrada 6 · R29 · M</span><b>$ 1.390.000</b></p>
+                  <p><span>Casco Giro Radix · M</span><b>$ 98.000</b></p>
+                  <p class="tot"><span>Total</span><b>$ 1.488.000</b></p>
+                </div>
+                <span class="u-btn pri lg co-cta">Confirmar pedido</span>
+                <p class="co-note"><svg class="ic"><use href="#i-lock"/></svg>Stock reservado mientras se confirma el pedido</p>
+              </div>
+              <span class="demo-stamp">Datos ficticios</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="buy-cap r" style="--i:7"><b>Pedido</b> con retiro o envío. El cobro online se suma con la integración de pagos.</figcaption>
+      </figure>
+    </div>
+    <p class="note buy-note r" style="--i:8"><svg class="ic"><use href="#i-info"/></svg><span>Fotos de producto aportadas por Laprida; precios, stock y dominio son ilustrativos. Medios de pago y envíos se definen con el comercio. El cobro online requiere integrar un proveedor de pagos (hoja de ruta).</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     06 · STOCK UNIFICADO
+     ====================================================================== -->
+<section class="slide s-stock" id="stock" data-chapter="06" data-title="Stock unificado" data-act="La plataforma" data-desc="Un solo inventario para el local y la web" aria-label="Stock unificado en tiempo real">
+  <div class="frame">
+    <div class="sk-top">
+      <div class="sk-head">
+        <p class="kicker r" style="--i:0"><span class="num">06</span>Stock unificado<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Un solo stock. <span class="hl">En tiempo real.</span> Para todos.</h2>
+        <p class="lead r" style="--i:2">Vendés en el local o por internet y el stock se actualiza en todos lados. Sin contar dos veces ni vender lo que ya no está.</p>
+      </div>
+      <figure class="ph sk-video r-pop r" style="--i:2">
+        <video data-src="assets/video/lp-deposito.mp4" poster="assets/video/lp-deposito.jpg" muted loop playsinline preload="none" aria-label="Video del depósito de Laprida con bicicletas en racks y cajas"></video>
+        <span class="tag tag--real">Depósito de Laprida · video real</span>
+      </figure>
+    </div>
+    <div class="sk-flow">
+      <ul class="sk-events">
+        <li class="r" style="--i:3"><svg class="ic"><use href="#i-cash-register"/></svg>Venta en el local<b class="neg">−1</b></li>
+        <li class="r" style="--i:4"><svg class="ic"><use href="#i-shopping-cart"/></svg>Venta online · reserva<b class="neg">−1</b></li>
+        <li class="r" style="--i:5"><svg class="ic"><use href="#i-package-export"/></svg>Compra recibida<b class="pos">+6</b></li>
+        <li class="r" style="--i:6"><svg class="ic"><use href="#i-refresh"/></svg>Devolución<b class="pos">+1</b></li>
+        <li class="r" style="--i:7"><svg class="ic"><use href="#i-adjustments"/></svg>Ajuste autorizado<b>±</b></li>
+        <li class="r" style="--i:8"><svg class="ic"><use href="#i-arrows-exchange"/></svg>Depósito → salón<b>⇄</b></li>
+        <li class="r" style="--i:9"><svg class="ic"><use href="#i-clipboard-check"/></svg>Inventario físico<b>✓</b></li>
+      </ul>
+      <div class="sk-core r-pop r" style="--i:6">
+        <div class="sk-core-in">
+          <p class="u-label">Inventario único</p>
+          <p class="sk-prod">Polygon Xtrada 6 · R29 · M</p>
+          <div class="sk-nums"><span><b>3</b>disponibles</span><span><b class="amber">1</b>reservada</span><span><b class="muted">2</b>mínimo</span></div>
+          <div class="sk-ch"><span><svg class="ic"><use href="#i-building-store"/></svg>Local</span><span><svg class="ic"><use href="#i-world-www"/></svg>Web</span><span><svg class="ic"><use href="#i-building-warehouse"/></svg>Depósito</span></div>
+          <p class="sk-same">Todos ven el mismo número</p>
+        </div>
+      </div>
+      <div class="sk-log r" style="--i:8">
+        <div class="ui ui-inline" style="--cols:30">
+          <div class="u-card">
+            <div class="u-card-h">Movimientos · trazabilidad <span class="u-badge nodot">Hoy</span></div>
+            <table class="u-table">
+              <thead><tr><th>Hora</th><th>Operación</th><th>Usuario</th><th class="num">Antes → después</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">10:42</td><td class="strong">Venta en el local<span class="sub">Ticket 0001-00004587</span></td><td>Vendedor 2</td><td class="num">4 → 3</td></tr>
+                <tr><td class="mono">11:15</td><td class="strong">Pedido web W-1048<span class="sub">Reservado hasta la entrega</span></td><td>Sistema</td><td class="num">3 → 3 <span class="u-up">(1 res.)</span></td></tr>
+                <tr><td class="mono">12:03</td><td class="strong">Transferencia<span class="sub">Depósito A-3 → Salón</span></td><td>Depósito</td><td class="num">= 3</td></tr>
+                <tr><td class="mono">16:30</td><td class="strong">Ajuste autorizado<span class="sub">Conteo físico · motivo registrado</span></td><td>Admin</td><td class="num">3 → 3</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <span class="demo-stamp">Datos ficticios</span>
+        </div>
+      </div>
+    </div>
+    <ul class="sk-chips r" style="--i:10">
+      <li class="pill"><svg class="ic"><use href="#i-bell"/></svg>Alertas de stock bajo</li>
+      <li class="pill"><svg class="ic"><use href="#i-layers-subtract"/></svg>Disponible, reservado y vendido</li>
+      <li class="pill"><svg class="ic"><use href="#i-clipboard-check"/></svg>Inventario físico y diferencias</li>
+      <li class="pill"><svg class="ic"><use href="#i-lock"/></svg>Sin ventas dobles entre canales</li>
+      <li class="pill"><svg class="ic"><use href="#i-report-analytics"/></svg>Historial por producto</li>
+    </ul>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     06b · PRODUCTOS Y VARIANTES
+     ====================================================================== -->
+<section class="slide s-catalog" id="catalogo" data-chapter="06" data-title="Productos y variantes" data-act="La plataforma" data-desc="Variantes, costos, precios y publicación" aria-label="Productos y variantes">
+  <div class="frame">
+    <div class="cg-grid">
+      <div class="device browser cg-mock r-pop r" style="--i:1">
+        <div class="chrome"><i></i><i></i><i></i><span class="url">gestion.laprida · Productos</span></div>
+        <div class="screen" style="--ar:16/10.2">
+          <div class="ui" style="--cols:66">
+            <div class="u-app">
+              <aside class="u-side">
+                <div class="u-logo"><img src="assets/img/lp-logo.webp" alt=""><span>Laprida<small>Gestión</small></span></div>
+                <span class="u-nav"><svg class="ic"><use href="#i-gauge"/></svg>Inicio</span>
+                <span class="u-nav"><svg class="ic"><use href="#i-cash-register"/></svg>Ventas</span>
+                <span class="u-nav on"><svg class="ic"><use href="#i-tag"/></svg>Productos</span>
+                <span class="u-nav"><svg class="ic"><use href="#i-packages"/></svg>Stock</span>
+                <span class="u-nav"><svg class="ic"><use href="#i-file-invoice"/></svg>Compras<span class="cnt">3</span></span>
+                <span class="u-nav"><svg class="ic"><use href="#i-users"/></svg>Clientes</span>
+                <span class="u-nav"><svg class="ic"><use href="#i-address-book"/></svg>Proveedores</span>
+                <span class="u-nav"><svg class="ic"><use href="#i-truck-delivery"/></svg>Pedidos<span class="cnt">4</span></span>
+                <span class="u-nav"><svg class="ic"><use href="#i-chart-bar"/></svg>Reportes</span>
+                <span class="u-nav"><svg class="ic"><use href="#i-sparkles"/></svg>Carga asistida</span>
+              </aside>
+              <div class="u-main">
+                <div class="u-top"><span class="u-crumb">Productos / Accesorios / <b>Cascos</b></span><span class="u-search"><svg class="ic"><use href="#i-search"/></svg>Buscar por nombre, código o escanear<kbd>⌘K</kbd></span><span class="u-avatar">AD</span></div>
+                <div class="u-body cg-body">
+                  <div class="cg-title">
+                    <img src="assets/img/pr-giro-lima.webp" alt="">
+                    <div><p class="u-h">Casco Giro Radix<small><span class="mono">CAS-GIR-RADIX</span> · Marca: Giro · Proveedor: Distribuidora Demo</small></p>
+                      <div class="row" style="--gap:.4em;margin-top:.5em"><span class="u-badge ok">Publicado en la web</span><span class="u-badge ok">A la venta en el local</span><span class="u-badge info">6 variantes</span></div></div>
+                    <span class="u-btn pri" style="margin-left:auto"><svg class="ic"><use href="#i-sparkles"/></svg>Completar con IA</span>
+                  </div>
+                  <div class="cg-tabs"><span class="on">Variantes y stock</span><span>Precios</span><span>Fotos y web</span><span>Proveedores</span><span>Historial</span></div>
+                  <div class="cg-cols">
+                    <div class="u-card">
+                      <div class="u-card-h">Stock por talle y color <span class="u-muted" style="font-weight:500">Total: 13 · reservado: 1</span></div>
+                      <table class="u-table cg-matrix">
+                        <thead><tr><th>Talle</th><th><span class="sw" style="--c:#1A1A1C;--c2:#3A3B3F"></span>Negro mate</th><th><span class="sw" style="--c:#6B6E75;--c2:#A5CC49"></span>Gris / lima</th></tr></thead>
+                        <tbody>
+                          <tr><td class="strong">S · 51–55</td><td><b class="q ok">2</b></td><td><b class="q zero">0</b></td></tr>
+                          <tr><td class="strong">M · 55–59</td><td><b class="q ok">4</b><span class="rsv">1 reservado</span></td><td><b class="q ok">3</b></td></tr>
+                          <tr><td class="strong">L · 59–63</td><td><b class="q ok">3</b></td><td><b class="q low">1</b></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <div class="cg-right">
+                      <div class="u-card">
+                        <div class="u-card-h">Precio y margen</div>
+                        <div class="cg-price"><span class="u-label">Costo</span><b class="mono">$ 58.000</b><span class="u-label">Precio</span><b class="mono">$ 98.000</b><span class="u-label">Margen est.</span><b class="mono" style="color:var(--u-ok)">41 %</b></div>
+                      </div>
+                      <div class="u-card">
+                        <div class="u-card-h">Ubicación</div>
+                        <p class="cg-loc"><span>Salón</span><i style="--w:38%"></i><b>5</b></p>
+                        <p class="cg-loc"><span>Depósito</span><i style="--w:62%"></i><b>8</b></p>
+                      </div>
+                      <div class="u-card cg-pub">
+                        <span><span class="tgl on"></span>Visible en la web</span>
+                        <span><span class="tgl on"></span>Venta en el local</span>
+                        <span><span class="tgl"></span>Solo exhibición</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="demo-stamp">Mockup · datos ficticios</span>
+          </div>
+        </div>
+      </div>
+      <div class="cg-text">
+        <p class="kicker r" style="--i:0"><span class="num">06</span>Productos y variantes<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Cada producto, con todas sus variantes, <span class="hl">en un solo lugar.</span></h2>
+        <ul class="cg-points">
+          <li class="r" style="--i:2"><svg class="ic"><use href="#i-layers-subtract"/></svg><span><b class="strong">Variantes vinculadas</b> por talle, rodado, color o medida, sin fichas duplicadas.</span></li>
+          <li class="r" style="--i:3"><svg class="ic"><use href="#i-percentage"/></svg><span><b class="strong">Costos, precios y márgenes</b> estimados, con historial de cada cambio.</span></li>
+          <li class="r" style="--i:4"><svg class="ic"><use href="#i-world-www"/></svg><span><b class="strong">Publicar y vender son controles distintos:</b> un producto puede estar en el local y no en la web, o solo en exhibición.</span></li>
+          <li class="r" style="--i:5"><svg class="ic"><use href="#i-barcode"/></svg><span><b class="strong">Códigos internos y etiquetas</b> para lo que no trae código de barras.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="cg-import r" style="--i:6">
+      <p class="kicker">Carga inicial asistida · capítulo 09</p>
+      <ol>
+        <li><svg class="ic"><use href="#i-database"/></svg>Importación masiva desde planillas</li>
+        <li><svg class="ic"><use href="#i-sparkles"/></svg>Lectura de facturas con IA</li>
+        <li><svg class="ic"><use href="#i-layers-subtract"/></svg>Duplicados y equivalencias detectados</li>
+        <li><svg class="ic"><use href="#i-clipboard-check"/></svg>Revisión antes de confirmar</li>
+      </ol>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     07 · PUNTO DE VENTA Y CAJA
+     ====================================================================== -->
+<section class="slide s-pos" id="punto-de-venta" data-chapter="07" data-title="Punto de venta y caja" data-act="La plataforma" data-desc="Vender en el mostrador y controlar la caja" aria-label="Punto de venta y caja">
+  <div class="bg" aria-hidden="true"><div class="pos-glow"></div></div>
+  <div class="frame">
+    <div class="pos-grid">
+      <div class="pos-text">
+        <p class="kicker r" style="--i:0"><span class="num">07</span>Punto de venta y caja<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Vender en el mostrador tiene que ser <span class="hl">simple.</span></h2>
+        <p class="lead r" style="--i:2">Buscar o escanear, elegir la variante, cobrar. El stock se actualiza solo y la caja queda registrada.</p>
+        <div class="pos-cards">
+          <div class="r" style="--i:3"><svg class="ic"><use href="#i-plus"/></svg><h3 class="h3">Alta rápida</h3><p class="small">¿Un producto sin cargar? Se registra con datos mínimos, se vende y queda para completar después.</p></div>
+          <div class="r" style="--i:4"><svg class="ic"><use href="#i-wallet"/></svg><h3 class="h3">Pagos combinados</h3><p class="small">Tarjeta, efectivo o transferencia en una misma venta.</p></div>
+          <div class="r" style="--i:5"><svg class="ic"><use href="#i-cash"/></svg><h3 class="h3">Caja por turno</h3><p class="small">Apertura, cierre, conteo y diferencias por usuario y por día.</p></div>
+        </div>
+        <figure class="ph pos-photo r" style="--i:6">
+          <img src="assets/img/ops-scanner.webp" alt="" width="1000" height="667" loading="lazy">
+          <span class="tag">Imagen ilustrativa</span>
+        </figure>
+      </div>
+      <div class="device tablet pos-mock r-pop r" style="--i:2">
+        <div class="screen" style="--ar:16/10.6">
+          <div class="ui" style="--cols:58">
+            <div class="pos-app">
+              <div class="pos-left">
+                <div class="pos-bar"><span class="u-logo" style="padding:0"><img src="assets/img/lp-logo.webp" alt=""><span>Caja 1<small>Turno mañana · Vendedor 2</small></span></span><span class="u-badge ok" style="margin-left:auto">Caja abierta</span></div>
+                <div class="pos-search"><svg class="ic"><use href="#i-barcode"/></svg><span>Buscar o escanear producto…</span><span class="pos-scan">Escáner listo</span></div>
+                <div class="pos-tiles">
+                  <span><svg class="ic"><use href="#i-wheel"/></svg>Cámaras</span>
+                  <span><svg class="ic"><use href="#i-wheel"/></svg>Cubiertas</span>
+                  <span><svg class="ic"><use href="#i-helmet"/></svg>Cascos</span>
+                  <span><svg class="ic"><use href="#i-star"/></svg>Favoritos</span>
+                  <span><svg class="ic"><use href="#i-bike"/></svg>Bicicletas</span>
+                  <span class="add"><svg class="ic"><use href="#i-plus"/></svg>Alta rápida</span>
+                </div>
+                <p class="u-label" style="margin:.2em 0 .1em">Resultados · “cámara 29”</p>
+                <div class="pos-results">
+                  <div><b>Cámara 29×2.10 · válvula presta</b><small>CAM-29-210-P · Salón 8 · Depósito 24</small><span class="mono">$ 14.900</span><i><svg class="ic"><use href="#i-plus"/></svg></i></div>
+                  <div><b>Cámara 29×2.10 · válvula auto</b><small>CAM-29-210-A · Salón 5 · Depósito 18</small><span class="mono">$ 13.900</span><i><svg class="ic"><use href="#i-plus"/></svg></i></div>
+                  <div class="low"><b>Cámara 29×2.40 · válvula presta</b><small>CAM-29-240-P · Salón 1 · <em>stock bajo</em></small><span class="mono">$ 16.500</span><i><svg class="ic"><use href="#i-plus"/></svg></i></div>
+                </div>
+              </div>
+              <div class="pos-cart">
+                <div class="pos-client"><span class="u-avatar lima">MG</span><div><b>Cliente: Martina G.</b><small>6 compras · ver historial</small></div></div>
+                <div class="pos-lines">
+                  <p><span><b>Polygon Xtrada 6 · R29 · M</b><small>BIC-POL-XT6-M</small></span><span class="qty">1</span><span class="mono">$ 1.390.000</span></p>
+                  <p><span><b>Casco Giro Radix · M</b><small>CAS-GIR-RADIX-M</small></span><span class="qty">1</span><span class="mono">$ 98.000</span></p>
+                  <p><span><b>Cámara 29×2.10 · presta</b><small>CAM-29-210-P</small></span><span class="qty">2</span><span class="mono">$ 29.800</span></p>
+                  <p class="disc"><span><b>Descuento 5 %</b><small>Autorizado por administración</small></span><span></span><span class="mono">− $ 75.890</span></p>
+                </div>
+                <div class="pos-pay">
+                  <span class="u-chip on"><svg class="ic"><use href="#i-credit-card"/></svg>Tarjeta $ 1.000.000</span>
+                  <span class="u-chip on"><svg class="ic"><use href="#i-cash"/></svg>Efectivo $ 441.910</span>
+                </div>
+                <div class="pos-total"><span>Total</span><b class="mono">$ 1.441.910</b></div>
+                <span class="u-btn pri lg pos-cta">Cobrar y registrar venta</span>
+              </div>
+            </div>
+            <div class="u-toast pos-toast"><span class="dot"></span>Stock actualizado en el local y en la web</div>
+            <span class="demo-stamp">Mockup · datos ficticios</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     08 · COMPRAS Y PROVEEDORES
+     ====================================================================== -->
+<section class="slide s-purchase on-light" id="compras" data-chapter="08" data-title="Compras y proveedores" data-act="La plataforma" data-desc="Órdenes, recepción, costos y proveedores" aria-label="Compras y proveedores">
+  <div class="frame">
+    <div class="pu-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">08</span>Compras y proveedores<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Comprar con orden. <span class="hl">Recibir con control.</span></h2>
+      </div>
+      <p class="lead r" style="--i:2">Cada compra suma stock, actualiza costos y queda vinculada a su proveedor y su factura. Sin costos desactualizados ni mercadería que entra sin control.</p>
+    </div>
+    <ol class="pu-circuit r" style="--i:3">
+      <li><svg class="ic"><use href="#i-address-book"/></svg>Proveedor</li>
+      <li><svg class="ic"><use href="#i-clipboard-list"/></svg>Orden de compra</li>
+      <li><svg class="ic"><use href="#i-package-export"/></svg>Recepción</li>
+      <li class="alert"><svg class="ic"><use href="#i-alert"/></svg>Control de diferencias</li>
+      <li><svg class="ic"><use href="#i-packages"/></svg>Ingreso a stock</li>
+      <li><svg class="ic"><use href="#i-percentage"/></svg>Costos actualizados</li>
+      <li><svg class="ic"><use href="#i-report-analytics"/></svg>Historial</li>
+    </ol>
+    <div class="pu-grid">
+      <div class="device browser pu-mock r-pop r" style="--i:4">
+        <div class="chrome"><i></i><i></i><i></i><span class="url">gestion.laprida · Compras · Recepción</span></div>
+        <div class="screen" style="--ar:16/8">
+          <div class="ui light" style="--cols:60">
+            <div class="pu-ui">
+              <div class="pu-ui-head">
+                <div><p class="u-h">Recepción de mercadería · OC-0142<small>Distribuidora Demo S.A. · pedida el 25/11 · llegó el 02/12</small></p></div>
+                <span class="u-badge warn" style="margin-left:auto">2 diferencias</span>
+              </div>
+              <table class="u-table">
+                <thead><tr><th>Producto</th><th class="num">Pedido</th><th class="num">Recibido</th><th class="num">Dif.</th><th class="num">Costo anterior</th><th class="num">Costo nuevo</th><th>Estado</th></tr></thead>
+                <tbody>
+                  <tr><td class="strong">Cámara 29×2.10 · presta<span class="sub">CAM-29-210-P</span></td><td class="num">20</td><td class="num">20</td><td class="num">—</td><td class="num">$ 9.070</td><td class="num u-up">$ 9.800 ▲ 8 %</td><td><span class="u-badge warn">Costo cambió</span></td></tr>
+                  <tr><td class="strong">Cubierta 29×2.25 · tacos<span class="sub">CUB-29-225</span></td><td class="num">10</td><td class="num">10</td><td class="num">—</td><td class="num">$ 41.500</td><td class="num">$ 41.500</td><td><span class="u-badge ok">OK</span></td></tr>
+                  <tr class="hl"><td class="strong">Pastillas de freno · orgánicas<span class="sub">PAS-ORG-01</span></td><td class="num">24</td><td class="num">22</td><td class="num u-up">−2</td><td class="num">$ 7.200</td><td class="num">$ 7.200</td><td><span class="u-badge err">Faltante</span></td></tr>
+                  <tr><td class="strong">Luz trasera recargable USB<span class="sub">Producto nuevo</span></td><td class="num">12</td><td class="num">12</td><td class="num">—</td><td class="num">—</td><td class="num">$ 18.900</td><td><span class="u-badge info">Crear ficha</span></td></tr>
+                </tbody>
+              </table>
+              <div class="pu-ui-foot"><span class="u-muted">Faltante registrado: reclamo al proveedor por 2 unidades</span><span class="u-btn">Registrar diferencia</span><span class="u-btn pri">Confirmar ingreso</span></div>
+            </div>
+            <span class="demo-stamp">Mockup · datos ficticios</span>
+          </div>
+        </div>
+      </div>
+      <div class="pu-side">
+        <figure class="ph pu-photo r-pop r" style="--i:5"><img src="assets/img/ops-recepcion.webp" alt="" width="1200" height="798" loading="lazy"><span class="tag">Imagen ilustrativa</span></figure>
+        <ul class="pu-points">
+          <li class="r" style="--i:6"><b>Proveedores</b> con contactos, condiciones, productos e historial de precios.</li>
+          <li class="r" style="--i:7"><b>Diferencias a la vista:</b> faltantes, sobrantes y cambios de costo antes de ingresar la mercadería.</li>
+          <li class="r" style="--i:8"><b>Facturas vinculadas</b> a cada compra y <b>reposición</b> sugerida según stock mínimo.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     09 · ORGANIZACIÓN INTELIGENTE DEL STOCK CON IA
+     ====================================================================== -->
+<section class="slide s-smart" id="stock-inicial" data-chapter="09" data-title="Stock inicial con IA" data-act="Stock inicial con IA" data-desc="Organización inteligente del inventario" aria-label="Organización inteligente del stock con inteligencia artificial">
+  <div class="bg" aria-hidden="true"><div class="smart-glow"></div></div>
+  <div class="frame">
+    <div class="si-top">
+      <div class="si-text">
+        <p class="kicker r" style="--i:0"><span class="num">09</span>Organización inteligente del stock<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Mucha mercadería. <span class="hl">Sin meses de tipeo.</span></h2>
+        <p class="lead r" style="--i:2">La plataforma incorpora desde el inicio herramientas inteligentes para organizar el inventario. Durante los primeros meses las perfeccionamos con la información y los documentos reales de Laprida.</p>
+      </div>
+      <div class="si-photos r-pop r" style="--i:2">
+        <figure class="ph">
+          <img src="assets/img/lp-deposito-cajas.webp" alt="Depósito de Laprida con estanterías llenas de cajas de repuestos y accesorios" width="800" height="720" loading="lazy">
+        </figure>
+        <figure class="ph">
+          <img src="assets/img/lp-deposito-bicis.webp" alt="Bicicletas en racks dentro del depósito de Laprida" width="730" height="720" loading="lazy">
+        </figure>
+        <span class="tag tag--real">Fotos reales · depósito de Laprida</span>
+      </div>
+    </div>
+    <ol class="si-flow" aria-label="Cómo se organiza el stock inicial">
+      <li class="r" style="--i:3"><span class="n">01</span><svg class="ic"><use href="#i-database"/></svg><b>Importar</b><small>Planillas Excel o CSV y listas de proveedores</small></li>
+      <li class="r" style="--i:4"><span class="n">02</span><svg class="ic"><use href="#i-file-invoice"/></svg><b>Leer facturas con IA</b><small>Productos, códigos, cantidades y costos</small></li>
+      <li class="r" style="--i:5"><span class="n">03</span><svg class="ic"><use href="#i-layers-subtract"/></svg><b>Detectar duplicados y faltantes</b><small>Equivalencias, datos incompletos e inconsistencias</small></li>
+      <li class="r" style="--i:6"><span class="n">04</span><svg class="ic"><use href="#i-clipboard-check"/></svg><b>Revisar y confirmar</b><small>La IA propone; el equipo aprueba</small></li>
+      <li class="r si-end" style="--i:7"><span class="n">05</span><svg class="ic"><use href="#i-packages"/></svg><b>Catálogo ordenado</b><small>Listo para vender en el local y en la web</small></li>
+    </ol>
+    <div class="si-when r" style="--i:8">
+      <div>
+        <p class="kicker"><i class="d-e1"></i>Desde el lanzamiento · Etapa 1</p>
+        <p class="small">Importación masiva · lectura de facturas · creación asistida de productos y costos · detección de duplicados y equivalencias</p>
+      </div>
+      <div>
+        <p class="kicker"><i class="d-e2"></i>Durante los 4 meses · Etapa 2</p>
+        <p class="small">Ajuste a los formatos de cada proveedor · mejores coincidencias y equivalencias · normalización de la carga masiva</p>
+      </div>
+    </div>
+    <p class="note si-note r" style="--i:9"><svg class="ic"><use href="#i-shield-lock"/></svg><span>Es un proceso asistido y controlado: la IA no carga todo sola ni reemplaza el conteo físico. Ordena, propone y ahorra el trabajo repetitivo.</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     09b · IMPORTACIÓN MASIVA
+     ====================================================================== -->
+<section class="slide s-import on-light" id="importacion" data-chapter="09" data-title="Importación masiva" data-act="Stock inicial con IA" data-desc="Planillas y listas de proveedores, ordenadas" aria-label="Importación masiva de productos">
+  <div class="frame">
+    <div class="ix-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">09</span>Importación masiva<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Subís la planilla.<br><span class="hl">El sistema la ordena.</span></h2>
+      </div>
+      <p class="lead r" style="--i:2">Excel, CSV o la lista de un proveedor: la plataforma reconoce las columnas, normaliza nombres y marcas, y señala lo que hay que revisar antes de importar.</p>
+    </div>
+    <div class="ix-grid">
+      <div class="device browser ix-mock r-pop r" style="--i:3">
+        <div class="chrome"><i></i><i></i><i></i><span class="url">gestion.laprida · Productos · Importar</span></div>
+        <div class="screen" style="--ar:16/7.5">
+          <div class="ui" style="--cols:64">
+            <div class="ix-ui">
+              <div class="ix-bar">
+                <span class="ix-file"><svg class="ic"><use href="#i-database"/></svg><span><b>lista_proveedor_diciembre.xlsx</b><small>248 filas · 7 columnas reconocidas</small></span></span>
+                <ol class="ix-steps"><li class="done">Archivo</li><li class="done">Columnas</li><li class="on">Revisión</li><li>Importar</li></ol>
+              </div>
+              <div class="ix-kpis">
+                <div class="u-card u-kpi ok"><span class="v">196</span><span class="u-label">Listas para importar</span></div>
+                <div class="u-card u-kpi info"><span class="v">31</span><span class="u-label">Coinciden con productos</span></div>
+                <div class="u-card u-kpi warn"><span class="v">12</span><span class="u-label">Posibles duplicados</span></div>
+                <div class="u-card u-kpi err"><span class="v">9</span><span class="u-label">Les faltan datos</span></div>
+              </div>
+              <div class="ix-cols">
+                <div class="u-card ix-table">
+                  <table class="u-table">
+                    <thead><tr><th>En la planilla</th><th>Cómo queda</th><th>Estado</th></tr></thead>
+                    <tbody>
+                      <tr><td class="mono">CASCO GIRO RADIX NEG M</td><td class="strong"><span class="ix-th"><img src="assets/img/pr-giro-radix.webp" alt=""></span>Casco Giro Radix · Negro mate · M</td><td><span class="u-badge ok">Nuevo</span></td></tr>
+                      <tr class="hl"><td class="mono">Casco Giro Radix negro talle M</td><td class="strong"><span class="ix-th"><img src="assets/img/pr-giro-radix.webp" alt=""></span>Igual a la fila anterior</td><td><span class="u-badge warn">Unificar</span></td></tr>
+                      <tr><td class="mono">GUANTE FOX CORTO NEGRO</td><td class="strong"><span class="ix-th"><img src="assets/img/pr-guantes-fox.webp" alt=""></span>Guantes Fox · cortos · Negro</td><td><span class="u-badge err">Falta talle</span></td></tr>
+                      <tr><td class="mono">FRENO SHIMANO MT200 DEL</td><td class="strong"><span class="ix-th"><img src="assets/img/pr-freno-mt200.webp" alt=""></span>Freno Shimano MT200 · delantero</td><td><span class="u-badge info">Actualizar costo</span></td></tr>
+                      <tr><td class="mono">CARAMAÑOLA FLY 550</td><td class="strong"><span class="ix-th"><img src="assets/img/pr-caramanola.webp" alt=""></span>Caramañola Fly 550</td><td><span class="u-badge ok">Nuevo</span></td></tr>
+                      <tr><td class="mono">CAMARA 29X2.10 PRESTA</td><td class="strong"><span class="ix-th ix-th--none"><svg class="ic"><use href="#i-wheel"/></svg></span>Cámara 29×2.10 · válvula presta</td><td><span class="u-badge info">Sumar stock</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="u-card ix-ai">
+                  <div class="u-card-h"><span><svg class="ic" style="color:var(--fucsia-hi)"><use href="#i-sparkles"/></svg> Sugerencias</span></div>
+                  <ul>
+                    <li>«NEG» y «negro» son el mismo color: <b>unificar</b>.</li>
+                    <li>14 cascos pueden agruparse como <b>variantes de 5 productos</b>.</li>
+                    <li>9 filas sin talle o sin precio: <b>completar antes de importar</b>.</li>
+                  </ul>
+                  <div class="ix-foot"><span class="u-btn">Revisar 21</span><span class="u-btn pri">Importar 227</span></div>
+                </div>
+              </div>
+            </div>
+            <span class="demo-stamp">Mockup · datos ficticios</span>
+          </div>
+        </div>
+      </div>
+      <ul class="ix-points">
+        <li class="r" style="--i:4"><svg class="ic"><use href="#i-adjustments"/></svg><span><b class="strong">Reconoce columnas</b> de planillas con distintos formatos.</span></li>
+        <li class="r" style="--i:5"><svg class="ic"><use href="#i-tag"/></svg><span><b class="strong">Normaliza</b> nombres, marcas, medidas y categorías.</span></li>
+        <li class="r" style="--i:6"><svg class="ic"><use href="#i-layers-subtract"/></svg><span><b class="strong">Detecta</b> duplicados, equivalencias y datos faltantes.</span></li>
+        <li class="r" style="--i:7"><svg class="ic"><use href="#i-clipboard-check"/></svg><span><b class="strong">Nada se importa</b> sin una revisión previa.</span></li>
+        <li class="why r" style="--i:8"><b>Resuelve</b><span>Tipear a mano listas de cientos de productos.</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     09c · LECTURA DE FACTURAS CON IA
+     ====================================================================== -->
+<section class="slide s-invoice" id="ia-facturas" data-chapter="09" data-title="Lectura de facturas con IA" data-act="Stock inicial con IA" data-desc="La IA propone, el equipo confirma" aria-label="Inteligencia artificial para facturas y documentos">
+  <div class="bg" aria-hidden="true"><div class="inv-glow"></div></div>
+  <div class="frame">
+    <div class="inv-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">09</span>Lectura de facturas con IA<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">La factura llega. La IA la lee. <span class="hl">Una persona decide.</span></h2>
+      </div>
+      <ol class="inv-steps r" style="--i:2">
+        <li><span>01</span>Documento<small>PDF o foto</small></li>
+        <li><span>02</span>Interpretación<small>datos y productos</small></li>
+        <li><span>03</span>Revisión<small>corregir o aceptar</small></li>
+        <li><span>04</span>Confirmación<small>impacta en el sistema</small></li>
+      </ol>
+    </div>
+    <div class="inv-stage">
+      <div class="inv-paper r-pop r" style="--i:3" aria-label="Factura de proveedor ficticia">
+        <div class="paper">
+          <div class="pp-head"><div><b>DISTRIBUIDORA DEMO S.A.</b><small>Documento ficticio para demostración</small></div><div class="pp-type"><b>A</b><small>FACTURA</small></div></div>
+          <div class="pp-meta"><span>N.º 0003-00012345</span><span>Fecha 02/12/2026</span><span>CUIT 30-00000000-0</span></div>
+          <table>
+            <thead><tr><th>Código</th><th>Descripción</th><th>Cant.</th><th>P. unit.</th></tr></thead>
+            <tbody>
+              <tr><td>CAM29210P</td><td>Camara 29x2.10 valv. presta</td><td>20</td><td>9.800,00</td></tr>
+              <tr><td>CUB29225</td><td>Cubierta 29x2.25 tacos</td><td>10</td><td>41.500,00</td></tr>
+              <tr><td>CUB-29-NG</td><td>CUB 29x2,25 TACOS NEGRA</td><td>4</td><td>41.500,00</td></tr>
+              <tr><td>LZT-REC</td><td>Luz trasera recargable USB</td><td>12</td><td>18.900,00</td></tr>
+              <tr><td>PUN-LK</td><td>Puños lock-on (par)</td><td>15</td><td>12.400,00</td></tr>
+            </tbody>
+          </table>
+          <div class="pp-tot"><span>Subtotal 1.189.800,00</span><span>Bonif. 5 % −59.490,00</span><span>IVA 21 % 237.365,10</span><b>Total 1.367.675,10</b></div>
+          <i class="scan" aria-hidden="true"></i>
+        </div>
+        <span class="tag tag--concept">Foto o PDF del proveedor</span>
+      </div>
+      <div class="inv-arrow r-fade r" style="--i:4" aria-hidden="true"><svg class="ic"><use href="#i-sparkles"/></svg></div>
+      <div class="inv-panel r-pop r" style="--i:5">
+        <div class="ui ui-inline" style="--cols:34">
+          <div class="u-card inv-card">
+            <div class="u-card-h"><span><svg class="ic" style="color:var(--fucsia-hi)"><use href="#i-sparkles"/></svg> Lectura asistida</span><span class="u-badge info">5 ítems · 2 a revisar</span></div>
+            <div class="inv-fields">
+              <span class="u-chip on">Proveedor ✓</span><span class="u-chip on">Comprobante ✓</span><span class="u-chip on">Fecha ✓</span><span class="u-chip on">Bonificación 5 % ✓</span><span class="u-chip on">IVA ✓</span><span class="u-chip on">Total ✓</span>
+            </div>
+            <ul class="inv-items">
+              <li><span class="st ok"><svg class="ic"><use href="#i-check"/></svg></span><div><b>Cámara 29×2.10 · presta</b><small>Coincide con CAM-29-210-P · <em class="w">costo +8 %</em></small></div><span class="u-badge warn">Actualizar costo</span></li>
+              <li><span class="st ok"><svg class="ic"><use href="#i-check"/></svg></span><div><b>Cubierta 29×2.25 · tacos</b><small>Coincide con CUB-29-225 · sin cambios</small></div><span class="u-badge ok">Listo</span></li>
+              <li class="rev"><span class="st warn">?</span><div><b>“CUB 29x2,25 TACOS NEGRA”</b><small>Posible duplicado de CUB-29-225</small></div><span class="u-badge warn">Unificar</span></li>
+              <li><span class="st new"><svg class="ic"><use href="#i-plus"/></svg></span><div><b>Luz trasera recargable USB</b><small>Producto nuevo · ficha sin foto</small></div><span class="u-badge info">Crear ficha</span></li>
+              <li class="rev"><span class="st warn">?</span><div><b>Puños lock-on (par)</b><small>Dos coincidencias posibles · elegir</small></div><span class="u-badge warn">Elegir</span></li>
+            </ul>
+            <div class="inv-foot">
+              <span class="inv-human"><svg class="ic"><use href="#i-user"/></svg>Revisa: Administración</span>
+              <span class="u-btn">Corregir</span><span class="u-btn pri">Confirmar compra</span>
+            </div>
+          </div>
+          <span class="demo-stamp">Mockup · datos ficticios</span>
+        </div>
+      </div>
+    </div>
+    <div class="inv-bottom">
+      <p class="note r" style="--i:6"><svg class="ic"><use href="#i-shield-lock"/></svg><span><b class="strong">Subís una factura y la plataforma propone</b> qué productos crear o actualizar, con cantidades y costos. Nada impacta en el stock ni en los costos hasta que alguien revisa y confirma.</span></p>
+      <p class="small r" style="--i:7">Durante los primeros meses ajustamos la lectura a los formatos reales de los proveedores de Laprida. Ninguna lectura automática es perfecta: por eso siempre hay revisión.</p>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     10 · CLIENTES Y PEDIDOS
+     ====================================================================== -->
+<section class="slide s-crm" id="clientes" data-chapter="10" data-title="Clientes y pedidos" data-act="Administrar" data-desc="Ficha de cliente y seguimiento de pedidos" aria-label="Clientes y pedidos">
+  <div class="bg" aria-hidden="true"><img src="assets/img/crm-grupo.webp" alt="" loading="lazy"></div>
+  <div class="frame">
+    <div class="crm-grid">
+      <div class="crm-text">
+        <p class="kicker r" style="--i:0"><span class="num">10</span>Clientes y pedidos<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">Cada cliente y cada pedido, <span class="hl">a la vista.</span></h2>
+        <p class="lead r" style="--i:2">Las compras del local y de la web en una misma ficha. Y cada pedido con su estado, de la reserva a la entrega.</p>
+        <div class="crm-block r" style="--i:3">
+          <p class="kicker">Pedidos de hoy · por estado</p>
+          <ol class="cp-pipe">
+            <li><b>3</b>Nuevos</li><li><b>3</b>Stock reservado</li><li class="on"><b>2</b>En preparación</li><li><b>2</b>Listos para retirar</li><li><b>1</b>Enviados</li><li><b>14</b>Entregados</li>
+          </ol>
+        </div>
+        <p class="why r" style="--i:4"><b>Resuelve</b><span>Pedidos que se pierden entre mensajes y clientes sin historial.</span></p>
+        <div class="crm-block crm-soon r" style="--i:5">
+          <p class="kicker">Después, CRM y fidelización<span class="scope scope--rm">Hoja de ruta</span></p>
+          <p class="small">Segmentos · campañas · puntos y beneficios · cumpleaños</p>
+        </div>
+      </div>
+      <div class="device browser crm-mock r-pop r" style="--i:2">
+        <div class="chrome"><i></i><i></i><i></i><span class="url">gestion.laprida · Clientes · Martina G.</span></div>
+        <div class="screen" style="--ar:16/10">
+          <div class="ui" style="--cols:60">
+            <div class="crm-ui">
+              <div class="crm-profile">
+                <span class="u-avatar lima crm-av">MG</span>
+                <div class="grow"><p class="u-h">Martina G.<small>Venado Tuerto · compra en el local y online</small></p>
+                  <div class="row" style="--gap:.35em;margin-top:.45em"><span class="u-badge acc">Compradora de bici</span><span class="u-badge info">Cliente frecuente</span><span class="u-badge warn">1 pedido en curso</span></div></div>
+                <div class="crm-kpis"><div class="u-kpi"><span class="u-label">Compras</span><span class="v">6</span></div><div class="u-kpi"><span class="u-label">Online</span><span class="v">3</span></div><div class="u-kpi"><span class="u-label">En curso</span><span class="v">1</span></div><div class="u-kpi"><span class="u-label">Desde</span><span class="v">2024</span></div></div>
+              </div>
+              <div class="crm-cols">
+                <div class="u-card">
+                  <div class="u-card-h">Actividad<span class="u-muted" style="font-weight:500">Local · tienda online</span></div>
+                  <ol class="crm-tl">
+                    <li><i class="t-web"><svg class="ic"><use href="#i-world-www"/></svg></i><div><b>Pedido web W-1048 · en preparación</b><small>Polygon Xtrada 6 · R29 · M · retiro en el local · 02/12</small></div></li>
+                    <li><i class="t-local"><svg class="ic"><use href="#i-building-store"/></svg></i><div><b>Compra en el local · Casco Giro Radix</b><small>Tarjeta · 18/11</small></div></li>
+                    <li><i class="t-web"><svg class="ic"><use href="#i-world-www"/></svg></i><div><b>Pedido web W-0991 · entregado</b><small>Guantes Fox · envío coordinado · 03/10</small></div></li>
+                    <li><i class="t-local"><svg class="ic"><use href="#i-building-store"/></svg></i><div><b>Compra en el local · cámaras y cubiertas</b><small>Pago combinado · 14/09</small></div></li>
+                    <li><i class="t-local"><svg class="ic"><use href="#i-building-store"/></svg></i><div><b>Compra en el local · Venzo MTB</b><small>Factura vinculada · 21/04</small></div></li>
+                  </ol>
+                </div>
+                <div class="crm-side">
+                  <div class="u-card">
+                    <div class="u-card-h">Pedido en curso</div>
+                    <div class="crm-bike"><svg class="ic"><use href="#i-package-export"/></svg><div><b>W-1048 · Xtrada 6 · M</b><small>Stock reservado · en preparación</small></div></div>
+                    <div class="crm-bike"><svg class="ic"><use href="#i-bell"/></svg><div><b>Aviso «listo para retirar»</b><small>Se registra al cambiar el estado</small></div></div>
+                  </div>
+                  <div class="u-card">
+                    <div class="u-card-h">Preferencias</div>
+                    <div class="row" style="--gap:.3em"><span class="u-chip">Rodado 29</span><span class="u-chip">Talle M</span><span class="u-chip">MTB</span><span class="u-chip">Accesorios</span></div>
+                  </div>
+                  <div class="crm-actions"><span class="u-btn pri"><svg class="ic"><use href="#i-plus"/></svg>Nuevo pedido</span><span class="u-btn">Historial</span></div>
+                </div>
+              </div>
+            </div>
+            <span class="demo-stamp">Mockup · cliente ficticio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span class="tag crm-tag">Imagen de fondo ilustrativa</span>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     11 · AUTOMATIZACIONES ESENCIALES
+     ====================================================================== -->
+<section class="slide s-auto" id="automatizaciones" data-chapter="11" data-title="Automatizaciones" data-act="Administrar" data-desc="Lo repetitivo lo hace el sistema" aria-label="Automatizaciones esenciales">
+  <div class="bg" aria-hidden="true">
+    <video data-src="assets/video/llanura.mp4" poster="assets/video/llanura.jpg" muted loop playsinline preload="none"></video>
+  </div>
+  <div class="frame">
+    <div class="au-head">
+      <p class="kicker r" style="--i:0"><span class="num">11</span>Automatizaciones esenciales<span class="scope">Etapa 1</span></p>
+      <h2 class="h1 r" style="--i:1">Lo repetitivo, <span class="hl">lo hace el sistema.</span></h2>
+      <p class="lead r" style="--i:2">Reglas simples que trabajan solas todos los días, para que el equipo se ocupe de atender y vender.</p>
+    </div>
+    <ol class="au-grid">
+      <li class="r" style="--i:3"><svg class="ic"><use href="#i-cash-register"/></svg><p class="au-when">Cuando se vende en el local</p><p class="au-then">Descuenta el stock y actualiza la tienda online.</p></li>
+      <li class="r" style="--i:4"><svg class="ic"><use href="#i-shopping-cart"/></svg><p class="au-when">Cuando entra un pedido online</p><p class="au-then">Reserva el producto y avisa al equipo.</p></li>
+      <li class="r" style="--i:5"><svg class="ic"><use href="#i-bell"/></svg><p class="au-when">Cuando un producto baja del mínimo</p><p class="au-then">Genera una alerta de reposición.</p></li>
+      <li class="r" style="--i:6"><svg class="ic"><use href="#i-package-export"/></svg><p class="au-when">Cuando se recibe una compra</p><p class="au-then">Suma stock y actualiza costos.</p></li>
+      <li class="r" style="--i:7"><svg class="ic"><use href="#i-file-invoice"/></svg><p class="au-when">Cuando se sube una factura</p><p class="au-then">La IA propone productos, cantidades y costos.</p></li>
+      <li class="r" style="--i:8"><svg class="ic"><use href="#i-database"/></svg><p class="au-when">Cuando se importa una planilla</p><p class="au-then">Normaliza los datos y detecta duplicados.</p></li>
+      <li class="r" style="--i:9"><svg class="ic"><use href="#i-clipboard-list"/></svg><p class="au-when">Cuando cambia el estado de un pedido</p><p class="au-then">Queda registrado y a la vista del equipo.</p></li>
+      <li class="r" style="--i:10"><svg class="ic"><use href="#i-fingerprint"/></svg><p class="au-when">Cuando alguien modifica stock o precios</p><p class="au-then">Guarda quién, cuándo y por qué.</p></li>
+    </ol>
+    <p class="note au-note r" style="--i:11"><svg class="ic"><use href="#i-info"/></svg><span>Estas reglas funcionan dentro de la plataforma. Los avisos por WhatsApp o correo electrónico se suman al integrar esos servicios (hoja de ruta).</span></p>
+  </div>
+  <span class="tag au-tag">Video ilustrativo</span>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     12 · PANEL ADMINISTRATIVO
+     ====================================================================== -->
+<section class="slide s-dash" id="panel" data-chapter="12" data-title="Panel administrativo" data-act="Administrar" data-desc="Indicadores, alertas, usuarios y permisos" aria-label="Panel administrativo">
+  <div class="bg" aria-hidden="true"><div class="dash-topo"></div></div>
+  <div class="frame">
+    <div class="ds-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">12</span>Panel administrativo<span class="scope">Etapa 1</span></p>
+        <h2 class="h1 r" style="--i:1">El negocio entero, <span class="hl">en una pantalla.</span></h2>
+      </div>
+      <p class="lead r" style="--i:2">Ventas por canal, caja, stock bajo, pedidos y compras. En la computadora del local o en el celular del dueño, sin revisar planillas.</p>
+    </div>
+    <div class="ds-grid">
+      <div class="device browser ds-mock r-pop r" style="--i:3">
+        <div class="chrome"><i></i><i></i><i></i><span class="url">gestion.laprida · Inicio</span></div>
+        <div class="screen" style="--ar:16/8.4">
+          <div class="ui" style="--cols:70">
+            <div class="ds-ui">
+              <div class="ds-bar"><p class="u-h">Resumen<small>Semana actual · local y tienda online</small></p><span class="u-chip on">Hoy</span><span class="u-chip">7 días</span><span class="u-chip">30 días</span><span class="u-chip">Personalizado</span></div>
+              <div class="ds-kpis">
+                <div class="u-card u-kpi"><span class="u-label">Ventas de hoy</span><span class="v">$ 2.940.000</span><span class="d" style="color:var(--u-ok)">▲ 12 % vs. sábado anterior</span></div>
+                <div class="u-card u-kpi"><span class="u-label">Ticket promedio</span><span class="v">$ 186.000</span><span class="d u-muted">16 operaciones</span></div>
+                <div class="u-card u-kpi"><span class="u-label">Pedidos pendientes</span><span class="v">5</span><span class="d" style="color:var(--u-warn)">1 con más de 3 h</span></div>
+                <div class="u-card u-kpi"><span class="u-label">Stock crítico</span><span class="v">12</span><span class="d" style="color:var(--u-err)">3 de alta rotación</span></div>
+                <div class="u-card u-kpi"><span class="u-label">Compras por recibir</span><span class="v">3</span><span class="d u-muted">1 con diferencias</span></div>
+              </div>
+              <div class="ds-row">
+                <div class="u-card ds-chart">
+                  <div class="u-card-h">Ventas por canal · últimos 14 días <span class="ds-legend"><i class="l1"></i>Local <i class="l2"></i>Online</span></div>
+                  <svg viewBox="0 0 420 130" preserveAspectRatio="none" aria-hidden="true">
+                    <g class="gl"><line x1="0" y1="30" x2="420" y2="30"/><line x1="0" y1="70" x2="420" y2="70"/><line x1="0" y1="110" x2="420" y2="110"/></g>
+                    <g class="b1"><rect x="6" y="62" width="20" height="48"/><rect x="36" y="54" width="20" height="56"/><rect x="66" y="70" width="20" height="40"/><rect x="96" y="58" width="20" height="52"/><rect x="126" y="44" width="20" height="66"/><rect x="156" y="36" width="20" height="74"/><rect x="186" y="80" width="20" height="30"/><rect x="216" y="60" width="20" height="50"/><rect x="246" y="52" width="20" height="58"/><rect x="276" y="66" width="20" height="44"/><rect x="306" y="56" width="20" height="54"/><rect x="336" y="42" width="20" height="68"/><rect x="366" y="34" width="20" height="76"/><rect x="396" y="40" width="20" height="70"/></g>
+                    <g class="b2"><rect x="6" y="48" width="20" height="12"/><rect x="36" y="40" width="20" height="12"/><rect x="66" y="52" width="20" height="16"/><rect x="96" y="40" width="20" height="16"/><rect x="126" y="26" width="20" height="16"/><rect x="156" y="16" width="20" height="18"/><rect x="186" y="66" width="20" height="12"/><rect x="216" y="40" width="20" height="18"/><rect x="246" y="30" width="20" height="20"/><rect x="276" y="46" width="20" height="18"/><rect x="306" y="34" width="20" height="20"/><rect x="336" y="18" width="20" height="22"/><rect x="366" y="8" width="20" height="24"/><rect x="396" y="14" width="20" height="24"/></g>
+                  </svg>
+                </div>
+                <div class="u-card ds-top">
+                  <div class="u-card-h">Más vendidos</div>
+                  <p><span>Cámara 29×2.10</span><i style="--w:92%"></i><b>38</b></p>
+                  <p><span>Pastillas de freno</span><i style="--w:48%"></i><b>19</b></p>
+                  <p><span>Cubierta 29×2.25</span><i style="--w:30%"></i><b>11</b></p>
+                  <p><span>Casco Giro Radix</span><i style="--w:22%"></i><b>8</b></p>
+                  <p><span>Polygon Xtrada 6</span><i style="--w:14%"></i><b>5</b></p>
+                </div>
+                <div class="u-card ds-margin">
+                  <div class="u-card-h">Margen estimado por categoría</div>
+                  <p><span>Repuestos</span><i style="--w:47%"></i><b>47 %</b></p>
+                  <p><span>Accesorios</span><i style="--w:44%"></i><b>44 %</b></p>
+                  <p><span>Indumentaria</span><i style="--w:41%"></i><b>41 %</b></p>
+                  <p><span>Bicicletas</span><i style="--w:31%"></i><b>31 %</b></p>
+                  <small class="u-muted">Estimado: no incluye gastos ni impuestos</small>
+                </div>
+              </div>
+            </div>
+            <span class="demo-stamp">Valores demostrativos · no son datos del comercio</span>
+          </div>
+        </div>
+      </div>
+      <div class="ds-side r" style="--i:6">
+        <p class="kicker">Control del sistema</p>
+        <ul class="ds-roles">
+          <li class="pill"><svg class="ic"><use href="#i-shield-lock"/></svg>Usuarios, roles y permisos</li>
+          <li class="pill"><svg class="ic"><use href="#i-fingerprint"/></svg>Registro de cada cambio</li>
+          <li class="pill"><svg class="ic"><use href="#i-report-analytics"/></svg>Reportes iniciales</li>
+          <li class="pill"><svg class="ic"><use href="#i-device-mobile"/></svg>Acceso desde el celular</li>
+        </ul>
+      </div>
+      <div class="device phone ds-phone r-pop r" style="--i:5">
+        <span class="island"></span>
+        <div class="screen">
+          <div class="ui">
+            <div class="m-status"><span>9:41</span><span>5G<i></i></span></div>
+            <div class="mp-head"><span class="u-label">Panel móvil</span><b>Hoy en Laprida</b></div>
+            <div class="mp-kpi"><span class="u-label">Ventas del día</span><b>$ 2.940.000</b><span class="mp-split"><i style="--w:72%"></i></span><small><span>Local 72 %</span><span>Online 28 %</span></small></div>
+            <p class="u-label mp-l">Alertas</p>
+            <ul class="mp-alerts">
+              <li class="err"><b>12 productos bajo mínimo</b><small>3 de alta rotación</small></li>
+              <li class="warn"><b>Factura para revisar</b><small>Distribuidora Demo · 2 ítems</small></li>
+              <li class="warn"><b>Pedido W-1050 sin preparar</b><small>Hace 3 h · retiro en el local</small></li>
+              <li><b>Caja 1 cerrada</b><small>Diferencia de $ 2.000 · ver detalle</small></li>
+            </ul>
+            <span class="demo-stamp">Valores demostrativos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     13 · TALLER Y REPARACIONES (hoja de ruta)
+     ====================================================================== -->
+<section class="slide s-workshop" id="taller" data-chapter="13" data-title="Taller y reparaciones" data-act="Evolución" data-desc="Hoja de ruta · de la recepción a la entrega" aria-label="Taller y reparaciones">
+  <div class="bg" aria-hidden="true"><video data-src="assets/video/taller.mp4" poster="assets/video/taller.jpg" muted loop playsinline preload="none"></video></div>
+  <div class="frame">
+    <div class="wk-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">13</span>Taller y reparaciones<span class="scope scope--rm">Hoja de ruta</span></p>
+        <h2 class="h1 r" style="--i:1">El taller, ordenado <span class="hl">de la recepción a la entrega.</span></h2>
+      </div>
+      <ol class="wk-flow r" style="--i:2">
+        <li>Recepción<small>datos, fotos, nº de cuadro</small></li><li>Diagnóstico</li><li>Presupuesto<small>repuestos + mano de obra</small></li><li>Aprobación<small>del cliente</small></li><li>Reparación</li><li>Lista</li><li>Entregada</li>
+      </ol>
+    </div>
+    <div class="wk-grid">
+      <div class="device browser wk-mock r-pop r" style="--i:3">
+        <div class="chrome"><i></i><i></i><i></i><span class="url">gestion.laprida · Taller · Tablero</span></div>
+        <div class="screen" style="--ar:16/8.4">
+          <div class="ui" style="--cols:66">
+            <div class="wk-ui">
+              <div class="wk-bar"><p class="u-h">Tablero del taller<small>11 órdenes activas · 1 demorada</small></p><span class="u-chip on">Todos</span><span class="u-chip">Mecánico A</span><span class="u-chip">Mecánico B</span><span class="u-btn pri" style="margin-left:auto"><svg class="ic"><use href="#i-plus"/></svg>Recibir bicicleta</span></div>
+              <div class="wk-cols">
+                <div class="wk-col"><p>Ingresadas <b>2</b></p>
+                  <div class="wk-card"><b>OT-0192 · Urbana R28</b><small>Ruido en la transmisión</small><span><span class="u-avatar sky">MA</span><em>Hoy</em></span></div>
+                  <div class="wk-card"><b>OT-0193 · Infantil R16</b><small>Cambio de cámara</small><span><span class="u-avatar amber">MB</span><em>Hoy</em></span></div></div>
+                <div class="wk-col"><p>Esperando aprobación <b>2</b></p>
+                  <div class="wk-card"><b>OT-0189 · Ruta R28</b><small>Presupuesto enviado · $ 74.000</small><span><span class="u-avatar sky">MA</span><em>Sin respuesta 2 días</em></span></div>
+                  <div class="wk-card"><b>OT-0190 · MTB R27,5</b><small>Service de suspensión</small><span><span class="u-avatar amber">MB</span><em>Ayer</em></span></div></div>
+                <div class="wk-col"><p>En reparación <b>3</b></p>
+                  <div class="wk-card on"><b>OT-0187 · MTB R29</b><small>Pastillas + purgado de frenos</small><span><span class="u-avatar sky">MA</span><em>Entrega 05/12</em></span></div>
+                  <div class="wk-card late"><b>OT-0181 · E-bike</b><small>Demorada · revisar</small><span><span class="u-avatar amber">MB</span><em>Vencida</em></span></div>
+                  <div class="wk-card"><b>OT-0185 · Gravel</b><small>Centrado de rueda</small><span><span class="u-avatar sky">MA</span><em>Hoy</em></span></div></div>
+                <div class="wk-col"><p>Esperando repuestos <b>1</b></p>
+                  <div class="wk-card"><b>OT-0183 · MTB R29</b><small>Cadena 12v · pedido a proveedor</small><span><span class="u-avatar amber">MB</span><em>06/12</em></span></div></div>
+                <div class="wk-col"><p>Listas para retirar <b>2</b></p>
+                  <div class="wk-card ok"><b>OT-0179 · Urbana R28</b><small>Cliente avisado</small><span><span class="u-avatar sky">MA</span><em>Lista</em></span></div>
+                  <div class="wk-card ok"><b>OT-0180 · Ruta R28</b><small>Cliente avisado</small><span><span class="u-avatar amber">MB</span><em>Lista</em></span></div></div>
+              </div>
+            </div>
+            <span class="demo-stamp">Mockup · datos ficticios</span>
+          </div>
+        </div>
+      </div>
+      <div class="device phone wk-phone r-pop r" style="--i:5">
+        <span class="island"></span>
+        <div class="screen">
+          <div class="ui light">
+            <div class="m-status"><span>9:41</span><span>5G<i></i></span></div>
+            <div class="tr-head"><span class="u-label">Seguimiento</span><b>Tu bici en el taller</b><small>OT-0187 · MTB R29 · Negro/lima</small></div>
+            <ol class="tr-steps">
+              <li class="done">Bicicleta recibida<small>01/12 · 4 fotos de ingreso</small></li>
+              <li class="done">Diagnóstico realizado</li>
+              <li class="done">Presupuesto aprobado<small>02/12 · $ 58.400</small></li>
+              <li class="now">En reparación<small>Mecánico asignado</small></li>
+              <li>Lista para retirar</li>
+              <li>Entregada</li>
+            </ol>
+            <div class="tr-card"><svg class="ic"><use href="#i-bell"/></svg><span>Te avisamos cuando esté lista.</span></div>
+            <span class="u-btn tr-btn"><svg class="ic"><use href="#i-message-chatbot"/></svg>Escribir al taller</span>
+            <span class="demo-stamp">Datos ficticios</span>
+          </div>
+        </div>
+      </div>
+      <div class="wk-notes">
+        <p class="r" style="--i:6"><svg class="ic"><use href="#i-packages"/></svg><span><b class="strong">Repuestos del stock:</b> se descuentan al usarse y quedan en la orden.</span></p>
+        <p class="r" style="--i:7"><svg class="ic"><use href="#i-bike"/></svg><span><b class="strong">Historial por bicicleta</b> y número de cuadro, con fotos y trabajos.</span></p>
+        <p class="r" style="--i:8"><svg class="ic"><use href="#i-shield-lock"/></svg><span><b class="strong">Garantías y posventa:</b> bicicletas registradas, garantías vigentes y service sugerido.</span></p>
+      </div>
+    </div>
+  </div>
+  <span class="tag wk-tag">Video ilustrativo · no es el taller de Laprida</span>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     14 · ASISTENTES DE IA (hoja de ruta)
+     ====================================================================== -->
+<section class="slide s-ai" id="asistente-ia" data-chapter="14" data-title="Asistentes de IA" data-act="Evolución" data-desc="Hoja de ruta · atención y administración" aria-label="Asistentes de inteligencia artificial">
+  <div class="bg" aria-hidden="true"><img src="assets/img/ia-manubrio.webp" alt="" loading="lazy"></div>
+  <div class="frame">
+    <div class="ai-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">14</span>Asistentes de IA<span class="scope scope--rm">Hoja de ruta</span></p>
+        <h2 class="h1 r" style="--i:1">Un asistente que <span class="hl">conoce el negocio.</span></h2>
+        <p class="lead r" style="--i:2">Uno para atender a los clientes y otro para ayudar a administrar. Trabajan con información autorizada del sistema.</p>
+      </div>
+      <ol class="ai-levels r" style="--i:3">
+        <li><span>1</span><b>Consulta</b><small>Responde con datos del sistema</small></li>
+        <li><span>2</span><b>Propuesta</b><small>Prepara una acción para revisar</small></li>
+        <li><span>3</span><b>Ejecución</b><small>Solo con permisos y confirmación humana</small></li>
+      </ol>
+    </div>
+    <div class="ai-grid">
+      <div class="ai-col">
+        <p class="ai-aud r" style="--i:3"><svg class="ic"><use href="#i-message-chatbot"/></svg>Asistente de atención</p>
+        <div class="device phone ai-phone r-pop r" style="--i:4">
+          <span class="island"></span>
+          <div class="screen">
+            <div class="ui light">
+              <div class="m-status"><span>9:41</span><span>5G<i></i></span></div>
+              <div class="chat-head"><span class="u-avatar">L</span><div><b>Asistente Laprida</b><small>Responde con stock real · deriva a un vendedor</small></div></div>
+              <div class="chat">
+                <p class="me">Busco una bici para caminos de tierra los fines de semana. Mido 1,72.</p>
+                <p class="bot">¡Buenísimo! Para tierra te conviene una <b>MTB rodado 29</b>. Con 1,72 m suele corresponder <b>talle M</b>; lo confirmamos en el local. Estas están disponibles:</p>
+                <div class="chat-cards">
+                  <div class="st-card"><div class="img"><img src="assets/img/pr-xtrada5.webp" alt="" loading="lazy"></div><span class="nm">Polygon Xtrada 5 · M</span><span class="st-stock">Disponible</span></div>
+                  <div class="st-card"><div class="img"><img src="assets/img/pr-venzo.webp" alt="" loading="lazy"></div><span class="nm">Venzo MTB · M</span><span class="st-stock low">Últimas 2</span></div>
+                </div>
+                <div class="chat-quick"><span>Comparar</span><span>Ver accesorios</span><span>Hablar con un vendedor</span></div>
+              </div>
+              <span class="demo-stamp">Ejemplo ficticio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ai-col ai-col-team">
+        <p class="ai-aud r" style="--i:3"><svg class="ic"><use href="#i-robot"/></svg>Asistente administrativo</p>
+        <div class="device browser ai-desk r-pop r" style="--i:5">
+          <div class="chrome"><i></i><i></i><i></i><span class="url">gestion.laprida · Asistente</span></div>
+          <div class="screen" style="--ar:16/9.6">
+            <div class="ui" style="--cols:54">
+              <div class="as-ui">
+                <p class="as-q"><span class="u-avatar">AD</span>¿Qué productos tienen stock crítico y conviene reponer esta semana?</p>
+                <div class="as-a">
+                  <p class="as-who"><svg class="ic"><use href="#i-sparkles"/></svg>Asistente · consultó Stock y Ventas de los últimos 30 días</p>
+                  <p>Hay <b>12 productos</b> por debajo del mínimo. Los tres con más rotación:</p>
+                  <table class="u-table">
+                    <thead><tr><th>Producto</th><th class="num">Stock</th><th class="num">Mínimo</th><th class="num">Vendidos 30 d</th></tr></thead>
+                    <tbody>
+                      <tr><td class="strong">Cámara 29×2.10 · presta</td><td class="num u-up">2</td><td class="num">10</td><td class="num">38</td></tr>
+                      <tr><td class="strong">Cubierta 29×2.25 · tacos</td><td class="num u-up">1</td><td class="num">4</td><td class="num">11</td></tr>
+                      <tr><td class="strong">Pastillas de freno · orgánicas</td><td class="num u-up">3</td><td class="num">8</td><td class="num">19</td></tr>
+                    </tbody>
+                  </table>
+                  <div class="as-prop"><span class="u-badge acc">Propuesta</span><span>Orden de compra sugerida · Distribuidora Demo · 3 ítems</span><span class="u-btn">Descartar</span><span class="u-btn pri">Revisar y aprobar</span></div>
+                </div>
+                <div class="as-input"><svg class="ic"><use href="#i-sparkles"/></svg>Preguntá sobre ventas, stock, pedidos o compras…</div>
+              </div>
+              <span class="demo-stamp">Mockup · datos ficticios</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ai-caps r" style="--i:7">
+      <p><b>Atención:</b> asesoramiento · comparación de modelos · rodado y talle · disponibilidad · ayuda durante la compra · derivación a un vendedor</p>
+      <p><b>Administración:</b> consultas de ventas y stock · resúmenes · alertas · propuestas de compra · tareas del día · información para decidir</p>
+      <p class="micro">WhatsApp Business: posible integración, sujeta a la disponibilidad de la API, la configuración y las condiciones del proveedor.</p>
+    </div>
+  </div>
+  <span class="tag ai-tag">Fondo ilustrativo</span>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     15 · ARMÁ TU BICI (hoja de ruta · configurador interactivo conceptual)
+     ====================================================================== -->
+<section class="slide s-config" id="arma-tu-bici" data-chapter="15" data-title="Armá tu bici" data-act="Evolución" data-desc="Hoja de ruta · configurador interactivo" aria-label="Armá tu bici: configurador interactivo">
+  <div class="bg" aria-hidden="true"><div class="cfg-glow"></div><div class="cfg-grid-bg"></div></div>
+  <div class="frame">
+    <div class="cfg" data-config>
+      <div class="cfg-left">
+        <div class="cfg-head">
+          <p class="kicker r" style="--i:0"><span class="num">15</span>Experiencia diferencial<span class="scope scope--rm">Hoja de ruta</span></p>
+          <h2 class="mega cfg-title r" style="--i:1">Armá<br><span class="hl">tu bici.</span></h2>
+          <p class="lead r" style="--i:2">Elegí cada parte y mirá el resultado al instante, con precio, disponibilidad y compatibilidad.</p>
+        </div>
+        <div class="cfg-stage r-fade r" style="--i:2">
+          <svg class="bike" data-bike viewBox="0 0 1000 620" role="img" aria-label="Vista lateral de la bicicleta configurada">
+            <defs>
+              <radialGradient id="bk-shadow"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+              <linearGradient id="bk-beam" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              <linearGradient id="bk-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            </defs>
+            <ellipse cx="500" cy="603" rx="380" ry="16" fill="url(#bk-shadow)"/>
+            <g class="beam"><path d="M842,214 L1000,170 L1000,270 Z" fill="url(#bk-beam)"/></g>
+            <g class="wheel" transform="translate(235 430)" data-wheel>
+              <circle class="tire" r="160"/><circle class="gum" r="149"/>
+              <circle class="rim" r="140"/><circle class="rim-deep" r="122"/>
+              <g class="spokes"></g>
+              <g class="rotor"><circle r="52"/><circle class="rotor-in" r="40"/></g>
+              <circle class="hub" r="12"/>
+              <g class="cassette"><circle r="30"/><circle r="23"/><circle r="16"/></g>
+            </g>
+            <g class="wheel" transform="translate(765 430)" data-wheel>
+              <circle class="tire" r="160"/><circle class="gum" r="149"/>
+              <circle class="rim" r="140"/><circle class="rim-deep" r="122"/>
+              <g class="spokes"></g>
+              <g class="rotor"><circle r="52"/><circle class="rotor-in" r="40"/></g>
+              <circle class="hub" r="12"/>
+            </g>
+            <g class="caliper"><rect x="255" y="352" width="34" height="20" rx="6" transform="rotate(-38 272 362)"/><rect x="742" y="358" width="34" height="20" rx="6" transform="rotate(22 759 368)"/></g>
+            <g class="chain"><path d="M455,392 L238,400"/><path d="M455,488 L238,460"/></g>
+            <g class="derailleur"><path d="M232,442 L246,478 L232,500"/><circle cx="246" cy="478" r="7"/><circle cx="232" cy="500" r="7"/></g>
+            <g class="frame-tubes">
+              <path class="t-cs" d="M455,440 L240,430"/>
+              <path class="t-ss" d="M418,232 L240,428"/>
+              <path class="t-st" d="M456,442 L412,212"/>
+              <path class="t-dt" d="M456,442 L733,302"/>
+              <path class="t-tt" d="M414,226 L716,238"/>
+              <path class="t-ht" d="M713,226 L740,312"/>
+              <path class="t-fork" d="M738,306 C748,350 757,392 765,430"/>
+              <path class="t-shine" d="M420,222 L712,234"/>
+            </g>
+            <g class="bottle"><rect x="560" y="300" width="40" height="96" rx="14" transform="rotate(-62 580 348)"/><rect class="cap" x="611" y="322" width="14" height="22" rx="4" transform="rotate(-62 618 333)"/></g>
+            <g class="crank"><circle class="ring" cx="455" cy="440" r="48"/><circle class="ring2" cx="455" cy="440" r="37"/><path class="arm" d="M455,440 L486,522"/><rect class="pedal" x="468" y="516" width="40" height="11" rx="4"/><circle class="bb" cx="455" cy="440" r="11"/></g>
+            <g class="post"><path d="M412,214 L401,160"/></g>
+            <path class="saddle" d="M338,152 C372,138 428,138 462,150 C452,163 392,166 342,161 Z"/>
+            <g class="stem"><path d="M716,228 L722,200 L778,192"/></g>
+            <g class="bar-drop"><path d="M776,192 C810,188 830,200 830,228 C830,258 812,270 792,266"/><path class="hood" d="M806,191 L818,176"/></g>
+            <g class="bar-flat"><path d="M774,194 L792,180 L810,176"/><path class="grip" d="M796,178 L822,172"/></g>
+            <g class="light"><rect x="815" y="205" width="26" height="16" rx="5"/></g>
+            <g class="hotspots">
+              <a class="hs" data-focus="color" transform="translate(585 300)"><circle r="13"/><text x="22" y="-14">Cuadro</text></a>
+              <a class="hs" data-focus="ruedas" transform="translate(140 330)"><circle r="13"/><text x="-26" y="-20" text-anchor="end">Ruedas</text></a>
+              <a class="hs" data-focus="transmision" transform="translate(455 440)"><circle r="13"/><text x="10" y="62">Transmisión</text></a>
+              <a class="hs" data-focus="manubrio" transform="translate(810 200)"><circle r="13"/><text x="20" y="-18">Manubrio</text></a>
+              <a class="hs" data-focus="frenos" transform="translate(765 430)"><circle r="13"/><text x="26" y="58">Frenos</text></a>
+            </g>
+          </svg>
+        </div>
+        <div class="cfg-summary r" style="--i:4">
+          <div><p class="u-label">Precio estimado</p><p class="cfg-price" data-cfg-total>$ 1.715.000</p><p class="cfg-demo">Valores ficticios de demostración</p></div>
+          <div class="cfg-avail" data-avail><span class="d"></span><span>Todas las partes disponibles</span></div>
+          <div class="cfg-actions"><button type="button" class="u-btn" data-cfg-action="guardar"><svg class="ic"><use href="#i-star"/></svg>Guardar</button><button type="button" class="u-btn" data-cfg-action="compartir"><svg class="ic"><use href="#i-link"/></svg>Compartir</button><button type="button" class="u-btn" data-cfg-action="presupuesto">Pedir presupuesto</button><button type="button" class="u-btn pri" data-cfg-action="carrito"><svg class="ic"><use href="#i-shopping-bag"/></svg>Al carrito</button></div>
+        </div>
+      </div>
+      <div class="cfg-panel r" style="--i:3" aria-label="Opciones del configurador">
+        <fieldset data-group="color"><legend>Color del cuadro <span data-label>Negro asfalto</span></legend>
+          <div class="cfg-swatches">
+            <button type="button" class="on" data-opt="#1C1D21" data-name="Negro asfalto" data-price="0" data-stock="ok" style="--c:#1C1D21" aria-label="Negro asfalto"></button>
+            <button type="button" data-opt="#DD0D8D" data-name="Fucsia" data-price="0" data-stock="ok" style="--c:#DD0D8D" aria-label="Fucsia"></button>
+            <button type="button" data-opt="#A5CC49" data-name="Lima" data-price="0" data-stock="pedido" style="--c:#A5CC49" aria-label="Lima"></button>
+            <button type="button" data-opt="#E8E8E3" data-name="Blanco tiza" data-price="0" data-stock="ok" style="--c:#E8E8E3" aria-label="Blanco tiza"></button>
+            <button type="button" data-opt="#7EACDD" data-name="Celeste" data-price="0" data-stock="ok" style="--c:#7EACDD" aria-label="Celeste"></button>
+          </div>
+        </fieldset>
+        <fieldset data-group="manubrio"><legend>Manubrio</legend>
+          <div class="cfg-opts"><button type="button" class="on" data-opt="drop" data-name="Manubrio de ruta" data-price="95000" data-stock="ok">Ruta<small>+ $ 95.000</small></button><button type="button" data-opt="flat" data-name="Manubrio plano" data-price="45000" data-stock="ok">Plano<small>+ $ 45.000</small></button></div>
+        </fieldset>
+        <fieldset data-group="ruedas"><legend>Ruedas</legend>
+          <div class="cfg-opts"><button type="button" class="on" data-opt="alu" data-name="Ruedas de aluminio" data-price="0" data-stock="ok">Aluminio<small>incluidas</small></button><button type="button" data-opt="deep" data-name="Ruedas perfil alto" data-price="620000" data-stock="pocas">Perfil alto<small>+ $ 620.000</small></button></div>
+        </fieldset>
+        <fieldset data-group="cubiertas"><legend>Cubiertas</legend>
+          <div class="cfg-opts"><button type="button" class="on" data-opt="black" data-name="Cubiertas negras" data-price="0" data-stock="ok">Negras<small>incluidas</small></button><button type="button" data-opt="gum" data-name="Cubiertas pared clara" data-price="38000" data-stock="ok">Pared clara<small>+ $ 38.000</small></button></div>
+        </fieldset>
+        <fieldset data-group="transmision"><legend>Transmisión</legend>
+          <div class="cfg-opts"><button type="button" class="on" data-opt="1x" data-name="Transmisión 1×12" data-price="420000" data-stock="ok">1×12<small>+ $ 420.000</small></button><button type="button" data-opt="2x" data-name="Transmisión 2×12" data-price="560000" data-stock="ok">2×12<small>+ $ 560.000</small></button></div>
+        </fieldset>
+        <fieldset data-group="frenos"><legend>Frenos</legend>
+          <div class="cfg-opts"><button type="button" class="on" data-opt="hyd" data-name="Disco hidráulico" data-price="240000" data-stock="ok">Hidráulico<small>+ $ 240.000</small></button><button type="button" data-opt="mech" data-name="Disco mecánico" data-price="110000" data-stock="ok">Mecánico<small>+ $ 110.000</small></button></div>
+        </fieldset>
+        <fieldset data-group="accesorios" data-multi><legend>Accesorios</legend>
+          <div class="cfg-opts"><button type="button" data-opt="bottle" data-name="Portacaramañola y caramañola" data-price="24000" data-stock="ok">Caramañola<small>+ $ 24.000</small></button><button type="button" data-opt="light" data-name="Luz delantera USB" data-price="36000" data-stock="ok">Luz delantera<small>+ $ 36.000</small></button></div>
+        </fieldset>
+        <p class="cfg-compat" data-compat><svg class="ic"><use href="#i-check"/></svg><span>Combinación compatible</span></p>
+      </div>
+    </div>
+    <p class="note cfg-note r" style="--i:6"><svg class="ic"><use href="#i-info"/></svg><span>Concepto interactivo (probalo: los botones funcionan). La profundidad real —capas 2D, fotos de producto o vista 3D— depende de las imágenes, componentes y reglas de compatibilidad que se definan con el comercio.</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     16 · EVOLUCIÓN DE LA PLATAFORMA — HOJA DE RUTA
+     ====================================================================== -->
+<section class="slide s-roadmap" id="hoja-de-ruta" data-chapter="16" data-title="Evolución de la plataforma" data-act="Evolución" data-desc="Una base sólida que crece por etapas" aria-label="Hoja de ruta: una plataforma que evoluciona">
+  <div class="bg" aria-hidden="true"><div class="road-topo"></div></div>
+  <div class="frame">
+    <div class="rm-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">16</span>Hoja de ruta</p>
+        <h2 class="h1 r" style="--i:1">Una plataforma que <span class="hl">evoluciona con Laprida.</span></h2>
+      </div>
+      <p class="lead r" style="--i:2">La primera versión no es descartable: es la base sobre la que se suman nuevas funciones, sin empezar de cero.</p>
+    </div>
+    <ol class="ev-cols">
+      <li class="ev-col ev-now r" style="--i:3">
+        <p class="ev-n"><span class="scope">Etapa 1</span>Lanzamiento</p>
+        <h3>La plataforma integral</h3>
+        <ul class="ev-list">
+          <li>Tienda online</li><li>Stock unificado</li><li>Punto de venta y caja</li><li>Compras y proveedores</li><li>Clientes y pedidos</li><li>Panel administrativo</li><li>Automatizaciones esenciales</li><li>Importación y facturas con IA</li>
+        </ul>
+      </li>
+      <li class="ev-col ev-4m r" style="--i:4">
+        <p class="ev-n"><span class="scope scope--e2">Etapa 2</span>Primeros 4 meses</p>
+        <h3>Adopción y ajustes</h3>
+        <ul class="ev-list">
+          <li>Capacitación y acompañamiento</li><li>Ajustes según el uso real</li><li>IA afinada con documentos reales</li><li>Procesos consolidados</li><li>Primeros pasos de la hoja de ruta</li>
+        </ul>
+      </li>
+      <li class="ev-col ev-next r" style="--i:5">
+        <p class="ev-n"><span class="scope scope--rm">Hoja de ruta</span>Después</p>
+        <h3>Nuevas capacidades, según prioridad</h3>
+        <ul class="ev-tiles">
+          <li><svg class="ic"><use href="#i-user-heart"/></svg>CRM y fidelización</li>
+          <li><svg class="ic"><use href="#i-tools"/></svg>Taller y reparaciones</li>
+          <li><svg class="ic"><use href="#i-message-chatbot"/></svg>Asistente de atención con IA</li>
+          <li><svg class="ic"><use href="#i-robot"/></svg>Asistente administrativo con IA</li>
+          <li><svg class="ic"><use href="#i-bike"/></svg>Armá tu bici</li>
+          <li><svg class="ic"><use href="#i-receipt"/></svg>Facturación ARCA</li>
+          <li><svg class="ic"><use href="#i-credit-card"/></svg>Pagos online y envíos</li>
+          <li><svg class="ic"><use href="#i-bell"/></svg>WhatsApp y comunicaciones</li>
+          <li><svg class="ic"><use href="#i-percentage"/></svg>Precios y márgenes avanzados</li>
+          <li><svg class="ic"><use href="#i-map-pin-check"/></svg>Nuevos canales y sucursales</li>
+        </ul>
+      </li>
+    </ol>
+    <p class="note rm-note r" style="--i:6"><svg class="ic"><use href="#i-info"/></svg><span>El orden se define junto con Laprida según el uso real. Todo lo de esta hoja de ruta está incluido en la inversión total; las integraciones dependen de los requisitos de cada proveedor (ARCA, medios de pago, WhatsApp, logística).</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     17 · IMPLEMENTACIÓN
+     ====================================================================== -->
+<section class="slide s-impl on-light" id="implementacion" data-chapter="17" data-title="Implementación" data-act="Implementación e inversión" data-desc="Del relevamiento a la puesta en marcha" aria-label="Implementación">
+  <div class="frame">
+    <div class="im-head">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">17</span>Implementación</p>
+        <h2 class="h1 r" style="--i:1">Así ponemos <span class="hl">la plataforma en marcha.</span></h2>
+      </div>
+      <p class="lead r" style="--i:2">La tecnología se adapta a la forma de trabajar de Laprida, no al revés. Cada paso se valida con el equipo antes de avanzar.</p>
+    </div>
+    <div class="im-track">
+      <p class="im-bracket r" style="--i:3"><span class="scope">Etapa 1</span>Plataforma integral y puesta en marcha</p>
+      <ol class="im-steps">
+        <li class="r" style="--i:3"><span class="n">01</span><svg class="ic"><use href="#i-clipboard-list"/></svg><b>Relevamiento</b><small>Procesos, productos, proveedores y prioridades.</small></li>
+        <li class="r" style="--i:4"><span class="n">02</span><svg class="ic"><use href="#i-settings-cog"/></svg><b>Configuración</b><small>Catálogo, categorías, usuarios y permisos.</small></li>
+        <li class="r" style="--i:5"><span class="n">03</span><svg class="ic"><use href="#i-sparkles"/></svg><b>Carga inicial asistida</b><small>Planillas, facturas y stock con ayuda de la IA.</small></li>
+        <li class="r" style="--i:6"><span class="n">04</span><svg class="ic"><use href="#i-checklist"/></svg><b>Pruebas</b><small>Ventas, compras y pedidos con casos reales.</small></li>
+        <li class="r" style="--i:7"><span class="n">05</span><svg class="ic"><use href="#i-presentation-analytics"/></svg><b>Capacitación</b><small>Para cada función del equipo.</small></li>
+        <li class="r im-go" style="--i:8"><span class="n">06</span><svg class="ic"><use href="#i-plug-connected"/></svg><b>Puesta en marcha</b><small>La plataforma empieza a operar.</small></li>
+      </ol>
+      <p class="im-after r" style="--i:9"><span class="scope scope--e2">Etapa 2</span>Cuatro meses de acompañamiento, ajustes y evolución sobre la plataforma ya en uso.</p>
+    </div>
+    <div class="im-need r" style="--i:10">
+      <p class="kicker">Para empezar, Laprida aporta</p>
+      <ul>
+        <li><svg class="ic"><use href="#i-database"/></svg>Planillas o listas de productos y precios que existan hoy</li>
+        <li><svg class="ic"><use href="#i-file-invoice"/></svg>Facturas recientes de los proveedores principales</li>
+        <li><svg class="ic"><use href="#i-users"/></svg>Integrantes del equipo y sus funciones</li>
+        <li><svg class="ic"><use href="#i-palette"/></svg>Logo, fotos y definiciones de marca</li>
+      </ul>
+    </div>
+    <p class="note im-note r" style="--i:11"><svg class="ic"><use href="#i-info"/></svg><span>Los plazos se acuerdan en la propuesta formal, después del relevamiento.</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     18 · INVERSIÓN · ETAPA 1 — PLATAFORMA INTEGRAL Y PUESTA EN MARCHA
+     ====================================================================== -->
+<section class="slide s-e1" id="etapa-1" data-chapter="18" data-title="Etapa 1 · Plataforma integral" data-act="Implementación e inversión" data-desc="Plataforma integral y puesta en marcha" aria-label="Etapa 1: plataforma integral y puesta en marcha">
+  <div class="bg" aria-hidden="true"><div class="e1-glow"></div></div>
+  <div class="frame">
+    <div class="e1-grid">
+      <div class="e1-left">
+        <p class="kicker r" style="--i:0"><span class="num">18</span>Inversión<span class="sep"></span>Etapa 1</p>
+        <h2 class="h1 r" style="--i:1">Plataforma integral <span class="hl">y puesta en marcha.</span></h2>
+        <p class="lead r" style="--i:2">Todo lo necesario para vender, comprar y controlar el stock desde un mismo sistema. No es una página web: es la plataforma del negocio.</p>
+        <div class="price-card r-pop r" style="--i:3">
+          <p class="u-label">Inversión · Etapa 1</p>
+          <p class="price-amount"><span class="cur">$</span>3.000.000<span class="iso">ARS</span></p>
+          <p class="small">Desarrollo, configuración, carga inicial asistida, pruebas, puesta en marcha y capacitación inicial.</p>
+        </div>
+      </div>
+      <div class="e1-groups">
+        <div class="e1-g r" style="--i:3">
+          <p class="e1-gh"><svg class="ic"><use href="#i-shopping-cart"/></svg>Vender</p>
+          <ul><li>Tienda online</li><li>Punto de venta</li><li>Caja</li><li>Clientes y pedidos</li></ul>
+        </div>
+        <div class="e1-g r" style="--i:4">
+          <p class="e1-gh"><svg class="ic"><use href="#i-packages"/></svg>Operar</p>
+          <ul><li>Catálogo</li><li>Stock unificado</li><li>Compras y proveedores</li><li>Panel administrativo</li><li>Roles y permisos</li><li>Reportes iniciales</li></ul>
+        </div>
+        <div class="e1-g e1-g--ai r" style="--i:5">
+          <p class="e1-gh"><svg class="ic"><use href="#i-sparkles"/></svg>Stock inteligente</p>
+          <ul><li>Importación masiva</li><li>Lectura de facturas con IA</li><li>Creación de productos y actualización de costos asistidas</li><li>Detección inicial de duplicados y equivalencias</li><li>Automatizaciones esenciales</li></ul>
+        </div>
+        <div class="e1-g r" style="--i:6">
+          <p class="e1-gh"><svg class="ic"><use href="#i-plug-connected"/></svg>Puesta en marcha</p>
+          <ul><li>Preparación</li><li>Pruebas</li><li>Puesta en marcha</li><li>Capacitación inicial</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     19 · INVERSIÓN · ETAPA 2 — ACOMPAÑAMIENTO, ADAPTACIÓN Y EVOLUCIÓN
+     ====================================================================== -->
+<section class="slide s-e2 on-light" id="etapa-2" data-chapter="19" data-title="Etapa 2 · Acompañamiento" data-act="Implementación e inversión" data-desc="Cuatro meses de acompañamiento, adaptación y evolución" aria-label="Etapa 2: acompañamiento, adaptación y evolución">
+  <div class="frame">
+    <div class="e2-grid">
+      <div class="e2-left">
+        <p class="kicker r" style="--i:0"><span class="num">19</span>Inversión<span class="sep"></span>Etapa 2</p>
+        <h2 class="h1 r" style="--i:1">Cuatro meses para que la plataforma <span class="hl">sea parte del día a día.</span></h2>
+        <p class="lead r" style="--i:2">La plataforma ya funciona desde la Etapa 1. Estos cuatro meses son para que el equipo la adopte, ajustarla al uso real y consolidar los procesos.</p>
+        <div class="price-card price-card--light r-pop r" style="--i:3">
+          <p class="u-label">Inversión · Etapa 2</p>
+          <p class="price-amount"><span class="cur">$</span>500.000<span class="iso">ARS / mes</span></p>
+          <p class="price-calc">4 meses · <b>$ 2.000.000</b></p>
+        </div>
+        <p class="e2-not r" style="--i:4"><b>No son cuotas de un sistema a medio hacer.</b> Es acompañamiento sobre una plataforma que ya está operando.</p>
+      </div>
+      <div class="e2-right">
+        <div class="e2-months r" style="--i:3" aria-label="Foco orientativo de cada mes">
+          <p class="kicker">Foco orientativo</p>
+          <ol>
+            <li><span>Mes 1</span><b>Arranque y adopción</b></li>
+            <li><span>Mes 2</span><b>Ajustes por uso real</b></li>
+            <li><span>Mes 3</span><b>Facturas, duplicados y costos</b></li>
+            <li><span>Mes 4</span><b>Consolidación y autonomía</b></li>
+          </ol>
+        </div>
+        <div class="e2-incl">
+          <div class="r" style="--i:4">
+            <p class="e2-gh"><svg class="ic"><use href="#i-heart-handshake"/></svg>Acompañamiento</p>
+            <ul><li>Presencial y remoto</li><li>Capacitación del equipo</li><li>Soporte cotidiano</li><li>Correcciones y estabilización</li></ul>
+          </div>
+          <div class="r" style="--i:5">
+            <p class="e2-gh"><svg class="ic"><use href="#i-packages"/></svg>Stock y datos</p>
+            <ul><li>Ayuda con la carga del stock inicial</li><li>Carga masiva y normalización</li><li>Lectura de facturas ajustada a los proveedores reales</li><li>Mejor detección de duplicados y equivalencias</li></ul>
+          </div>
+          <div class="r" style="--i:6">
+            <p class="e2-gh"><svg class="ic"><use href="#i-route"/></svg>Evolución</p>
+            <ul><li>Ajustes según el uso real</li><li>Mejoras acordadas</li><li>Compras y costos más afinados</li><li>Avance de la hoja de ruta</li></ul>
+          </div>
+        </div>
+        <p class="e2-goal r" style="--i:7"><span class="kicker">Al terminar</span><span class="pill"><svg class="ic"><use href="#i-check"/></svg>Plataforma estable</span><span class="pill"><svg class="ic"><use href="#i-check"/></svg>Equipo autónomo</span><span class="pill"><svg class="ic"><use href="#i-check"/></svg>Procesos organizados</span></p>
+      </div>
+    </div>
+    <p class="note e2-note r" style="--i:8"><svg class="ic"><use href="#i-info"/></svg><span>Las mejoras se priorizan juntos en una hoja de ruta acordada, y la presencia en el local se coordina según un plan. No incluye desarrollo ilimitado ni la digitalización manual de todo el inventario.</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     20 · INVERSIÓN TOTAL
+     ====================================================================== -->
+<section class="slide s-invest" id="inversion" data-chapter="20" data-title="Inversión total" data-act="Implementación e inversión" data-desc="Plataforma completa y acompañamiento" aria-label="Inversión total">
+  <div class="bg" aria-hidden="true"><div class="iv-glow"></div></div>
+  <div class="frame">
+    <div class="iv-top">
+      <div>
+        <p class="kicker r" style="--i:0"><span class="num">20</span>Inversión total</p>
+        <h2 class="h1 r" style="--i:1">Una inversión clara <span class="hl">para toda la plataforma.</span></h2>
+      </div>
+      <div class="iv-total r-pop r" style="--i:2">
+        <p class="u-label">Total</p>
+        <p class="iv-amount"><span class="cur">$</span>5.000.000<span class="iso">ARS</span></p>
+      </div>
+    </div>
+    <div class="iv-split r" style="--i:3">
+      <div class="iv-bar" aria-hidden="true"><span class="b1" style="--w:60%"></span><span class="b2" style="--w:40%"></span></div>
+      <div class="iv-parts">
+        <div class="iv-part p1">
+          <p class="iv-pn"><i></i>Etapa 1</p>
+          <p class="iv-pt">Plataforma integral y puesta en marcha</p>
+          <p class="iv-pv">$ 3.000.000</p>
+        </div>
+        <div class="iv-part p2">
+          <p class="iv-pn"><i></i>Etapa 2</p>
+          <p class="iv-pt">Acompañamiento, adaptación y evolución</p>
+          <p class="iv-pv">$ 500.000 × 4 meses = $ 2.000.000</p>
+        </div>
+      </div>
+    </div>
+    <div class="iv-bottom">
+      <div class="iv-gets r" style="--i:4">
+        <p class="kicker">Al terminar las dos etapas</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>La plataforma integral funcionando</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>El stock organizado con herramientas inteligentes</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Un equipo capacitado y autónomo</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Una base lista para seguir creciendo</li>
+        </ul>
+      </div>
+      <div class="iv-third r" style="--i:5">
+        <p class="kicker">No incluye · servicios de terceros</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-cloud-check"/></svg>Hosting e infraestructura</li>
+          <li><svg class="ic"><use href="#i-sparkles"/></svg>Consumo de IA</li>
+          <li><svg class="ic"><use href="#i-message-chatbot"/></svg>WhatsApp Business</li>
+          <li><svg class="ic"><use href="#i-bell"/></svg>Envío de correos</li>
+          <li><svg class="ic"><use href="#i-credit-card"/></svg>Comisiones de medios de pago</li>
+          <li><svg class="ic"><use href="#i-truck"/></svg>Logística y envíos</li>
+        </ul>
+        <p class="small">Se contratan aparte, según el uso, y se detallan en la propuesta formal.</p>
+      </div>
+    </div>
+    <p class="note iv-note r" style="--i:6"><svg class="ic"><use href="#i-info"/></svg><span>Incluye la plataforma completa y todas las capacidades de la hoja de ruta. Importes en pesos argentinos; vigencia, actualización, impuestos y condiciones de pago se definen en la propuesta formal.</span></p>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     21 · CÓMO SEGUIMOS
+     ====================================================================== -->
+<section class="slide s-next on-light" id="proximos-pasos" data-chapter="21" data-title="Cómo seguimos" data-act="Implementación e inversión" data-desc="Relevamiento, propuesta formal e inicio" aria-label="Próximos pasos">
+  <div class="frame">
+    <div class="nx-grid">
+      <div class="nx-text">
+        <p class="kicker r" style="--i:0"><span class="num">21</span>Próximos pasos</p>
+        <h2 class="h1 r" style="--i:1">Cómo <span class="hl">seguimos.</span></h2>
+        <ol class="nx-steps">
+          <li class="r" style="--i:2"><span>01</span><div><h3 class="h3">Reunión de relevamiento</h3><p class="small">Validamos procesos, datos, equipamiento y prioridades con el equipo de Laprida.</p></div></li>
+          <li class="r" style="--i:3"><span>02</span><div><h3 class="h3">Propuesta formal</h3><p class="small">Un documento aparte con alcance, importes, condiciones y vigencia.</p></div></li>
+          <li class="r" style="--i:4"><span>03</span><div><h3 class="h3">Inicio de la Etapa 1</h3><p class="small">Con la aceptación de la propuesta comienza la construcción de la plataforma.</p></div></li>
+        </ol>
+      </div>
+      <div class="nx-doc r-pop r" style="--i:3" aria-label="Contenido del presupuesto formal">
+        <div class="nx-paper">
+          <p class="nx-pdf">PDF · Documento independiente</p>
+          <p class="nx-title">Presupuesto técnico-comercial</p>
+          <p class="nx-sub">Bicicletería Laprida · Plataforma integral · Etapas 1 y 2</p>
+          <ol>
+            <li>Alcance</li><li>Importes</li><li>Condiciones de pago</li><li>Servicios de terceros</li><li>Garantía</li><li>Soporte</li><li>Exclusiones</li><li>Vigencia</li><li>Datos de las partes</li><li>Aceptación y firma</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="folio"></p>
+</section>
+
+<!-- ======================================================================
+     CIERRE
+     ====================================================================== -->
+<section class="slide s-close" id="cierre" data-chapter="21" data-title="Cierre" data-act="Implementación e inversión" data-desc="Todo Laprida, conectado" aria-label="Cierre">
+  <div class="bg" aria-hidden="true">
+    <video data-src="assets/video/cierre.mp4" poster="assets/video/cierre.jpg" muted loop playsinline preload="none"></video>
+  </div>
+  <div class="frame">
+    <div class="cl-wrap">
+      <img class="cl-logo r-pop r" style="--i:0" src="assets/img/lp-logo.webp" alt="Logo de Bicicletería Laprida" width="640" height="640" loading="lazy">
+      <h2 class="cl-title r" style="--i:1">Más control. Menos trabajo manual. <span class="hl">Más oportunidades para crecer.</span></h2>
+      <p class="lead cl-lead r" style="--i:2">Todo Laprida en una sola plataforma: la tienda online, el local, el stock, las compras y los clientes, conectados desde el primer día.</p>
+      <div class="cl-cta r" style="--i:3"><span class="pill pill--solid"><svg class="ic"><use href="#i-calendar-time"/></svg>Próximo paso: reunión de relevamiento</span><span class="pill"><svg class="ic"><use href="#i-file-invoice"/></svg>Propuesta formal en documento aparte</span></div>
+    </div>
+  </div>
+  <span class="tag cl-tag">Video ilustrativo</span>
+  <p class="folio"></p>
+</section>
+
+</main>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+<nav class="pager" aria-label="Paginación">
+  <button type="button" data-prev aria-label="Diapositiva anterior"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg><span class="lbl">Anterior</span></button>
+  <span class="count" aria-live="polite"><b data-current>01</b> / <span data-total>26</span></span>
+  <button type="button" data-next aria-label="Diapositiva siguiente"><span class="lbl">Siguiente</span><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+</nav>
+<p class="kbd-hint" aria-hidden="true"><kbd>←</kbd><kbd>→</kbd> navegar · <kbd>I</kbd> índice · <kbd>F</kbd> pantalla completa</p>
+
+<div class="toc" id="toc" role="dialog" aria-modal="true" aria-labelledby="toc-title" hidden>
+  <div class="toc-head">
+    <h2 id="toc-title">Índice de capítulos</h2>
+    <button class="btn-ghost" type="button" data-toc-close><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Cerrar</span></button>
+  </div>
+  <div class="toc-grid" data-toc-list></div>
+</div>
+
+<script src="js/main.js" defer></script>
+<script src="js/configurador.js" defer></script>
+</body>
+</html>

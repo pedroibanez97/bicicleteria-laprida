@@ -1,0 +1,23 @@
+# Este repositorio es PÚBLICO y alimenta GitHub Pages.
+# Lista blanca: se ignora todo y se versiona solo lo que se publica.
+# Quedan fuera: contexto/, recursos/, DOCUMENTO-MAESTRO.md, README.md,
+# propuesta/README.md, propuesta/informe-validacion.md, propuesta/mockups/
+# y propuesta/herramientas/ (material interno o de trabajo).
+
+/*
+!/.gitignore
+!/.github/
+
+!/propuesta/
+/propuesta/*
+!/propuesta/index.html
+!/propuesta/html/
+!/propuesta/pdf/
+
+# Archivos del sistema y del editor, en cualquier carpeta
+.DS_Store
+Thumbs.db
+*.swp
+*~
+node_modules/
+.env*

@@ -1,0 +1,49 @@
+# Publica la propuesta en GitHub Pages cada vez que se actualiza main.
+# Sitio estático: no hay build, solo se arma _site con lo que se publica.
+name: Publicar en GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v7
+
+      - name: Armar el sitio
+        run: |
+          mkdir _site
+          cp propuesta/index.html _site/
+          cp -R propuesta/html propuesta/pdf _site/
+          find _site -name '.DS_Store' -delete
+          test -f _site/html/index.html
+          test -f _site/pdf/propuesta-bicicleteria-laprida.pdf
+          du -sh _site
+
+      - name: Configurar Pages
+        uses: actions/configure-pages@v6
+
+      - name: Subir el sitio
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v5
