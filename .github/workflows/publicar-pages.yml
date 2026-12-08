@@ -17,11 +17,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publicar:
+  # Dos jobs (armar y publicar), como en los workflows de ejemplo de GitHub:
+  # en un solo job, deploy-pages llegó a buscar el artefacto antes de que la
+  # API lo listara y falló con «No artifacts named github-pages».
+  armar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Descargar el repositorio
         uses: actions/checkout@v7
@@ -44,6 +44,13 @@ jobs:
         with:
           path: _site
 
+  publicar:
+    needs: armar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v5
