@@ -349,6 +349,11 @@
         img.setAttribute('src', 'assets/img/pdf/' + m[1] + '.jpg');
       }
     });
+    // Enlaces a otras páginas del sitio: en el PDF apuntan a la dirección pública (nunca a una ruta local)
+    $$('a[data-pdf-href]').forEach(function (a) {
+      if (!a.hasAttribute('data-web-href')) a.setAttribute('data-web-href', a.getAttribute('href'));
+      a.setAttribute('href', a.getAttribute('data-pdf-href'));
+    });
     $$('video').forEach(function (v) {
       var poster = v.getAttribute('poster');
       if (!poster) return;
@@ -385,6 +390,10 @@
     printAdded.forEach(function (c) { d.classList.remove(c); });
     printAdded = [];
     $$('.pdf-head').forEach(function (h) { h.remove(); });
+    $$('a[data-web-href]').forEach(function (a) {
+      a.setAttribute('href', a.getAttribute('data-web-href'));
+      a.removeAttribute('data-web-href');
+    });
     $$('img[data-web-src]').forEach(function (img) {
       img.setAttribute('src', img.getAttribute('data-web-src'));
       img.removeAttribute('data-web-src');
